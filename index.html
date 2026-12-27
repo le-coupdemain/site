@@ -1,0 +1,1229 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le Coup Demain – Jardin, aménagement et réparations en Valais central</title>
+<meta name="claude:search" content="Site vitrine d'un artisan du Valais central : jardin, aménagement et réparations. Grande photo d'accueil, services, galerie avant/après, vidéos de chantier, présentation de l'artisan, réservation de visite gratuite et contact. Style brun et cuivre, titres en capitales classiques.">
+<meta name="description" content="Le Coup Demain : un seul artisan pour votre jardin, vos aménagements et vos réparations en Valais central. Création et entretien de terrasses. Déneigement en hiver. Visite et devis gratuits. Basé à Grugnay (Chamoson).">
+<link rel="icon" href="img/favicon-ccd.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/playfair-display@5/500.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/playfair-display@5/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/playfair-display@5/500-italic.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/cinzel@5/700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/cormorant-garamond@5/500-italic.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/lato@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/lato@5/700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/nothing-you-could-do@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/mrs-saint-delafield@5/400.css">
+<style>
+:root{
+  --brun:#3b2a1e; --brun2:#2a1d14; --cuivre:#8a5a35; --creme:#f4ede4; --creme2:#ebe1d4;
+  --orange:#d2550a; --orange2:#b44708; --texte:#21160e; --gris:#3f2f24;
+  --rayon:4px; --max:1120px;
+  --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .23 0 0 0 0 .16 0 0 0 0 .1 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Lato,system-ui,sans-serif;color:var(--texte);background:#fff;line-height:1.65;font-size:18px}
+img,video{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+h1,h2,h3,.fact b,.gscore .big{font-variant-numeric:lining-nums}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:600;line-height:1.15;letter-spacing:-.01em}
+h2{font-size:clamp(1.6rem,3.2vw,2.3rem);color:var(--brun);margin-bottom:.4em}
+.kicker{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:500;font-size:1.3rem;color:var(--cuivre);margin-bottom:.2em;display:block}
+section h2::after{content:"";display:block;width:56px;height:2px;background:var(--cuivre);margin-top:18px}.center h2::after{margin:18px auto 0}.videos h2::after,.contact h2::after{background:#f0b48a}
+.lead{font-size:1.2rem;color:var(--texte);max-width:640px}
+section{padding:88px 0}
+.center{text-align:center}.center .lead{margin:0 auto}
+
+/* boutons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;padding:15px 28px;border-radius:3px;font-weight:700;letter-spacing:.03em;text-decoration:none;font-size:1rem;transition:.2s;border:2px solid transparent;cursor:pointer}
+.btn-cta{background:var(--orange);color:#fff;box-shadow:0 6px 16px rgba(210,85,10,.28)}
+.btn-cta:hover{background:var(--orange2);transform:translateY(-1px)}
+.btn-ghost{border-color:rgba(255,255,255,.8);color:#fff}
+.btn-ghost:hover{background:#fff;color:var(--brun)}
+.btn-line{border-color:var(--cuivre);color:var(--cuivre)}
+.btn-line:hover{background:var(--cuivre);color:#fff}
+
+/* en-tête */
+.ticker{background:#c4581a;color:#fff;overflow:hidden;font-size:.95rem;position:relative;z-index:51}
+.tk-track{display:flex;width:max-content;padding-left:24px;animation:tk 45s linear infinite}
+@media (hover:hover){.ticker:hover .tk-track{animation-play-state:paused}}
+@media (max-width:600px){.tk-track{animation-duration:32s}.tk-i{font-size:.88rem}}
+.tk-set{display:flex}
+.tk-i{display:flex;align-items:center;gap:10px;padding:9px 0;color:#fff;text-decoration:none;white-space:nowrap}
+.tk-i::after{content:"";width:6px;height:6px;border-radius:50%;background:#f8d9bf;margin:0 34px}
+.tk-i b{font-weight:700;text-transform:uppercase;letter-spacing:.06em;font-size:.82rem;background:rgba(0,0,0,.18);padding:3px 9px;border-radius:3px}
+.tk-i:hover{text-decoration:underline}
+body.hors-hiver .tk-i.s-hiver,body.hors-printemps .tk-i.s-printemps,body.hors-fetes .tk-i.s-fetes{display:none!important}
+@keyframes tk{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.tk-track{animation:none;padding:0;width:auto;justify-content:center}.tk-set[aria-hidden]{display:none}.tk-set{width:100%;justify-content:center}.tk-set .tk-i:not(.on){display:none}.tk-set .tk-i{white-space:normal;text-align:center;justify-content:center;padding:9px 14px;animation:tkf .6s}.tk-i::after{display:none}}
+@keyframes tkf{from{opacity:0}to{opacity:1}}
+header{position:sticky;top:0;z-index:50;background:rgba(42,29,20,.96);backdrop-filter:blur(6px)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:74px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
+.brand img{width:50px;height:50px}
+.brand small{display:block;font-family:Lato,sans-serif;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:#d8c3ad;font-weight:400}
+.brand span{line-height:1;font-family:"Nothing You Could Do",cursive;font-weight:400;font-size:1.4rem;letter-spacing:.02em;line-height:1.3}
+.brand small{margin-top:2px}
+.menu{display:flex;align-items:center;gap:26px}
+.menu a{color:#e9dccd;text-decoration:none;font-size:.95rem}
+.menu a:hover{color:#fff}
+.menu a.tel{display:inline-flex;align-items:center;gap:8px;color:#fff;font-weight:700;border:1px solid rgba(255,255,255,.45);padding:9px 16px;border-radius:3px}
+.menu a.tel:hover{background:#fff;color:var(--brun)}
+.menu a.tel svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round}
+.menu .btn{padding:10px 20px;font-size:.9rem;color:#fff}
+
+/* hero */
+.hero{position:relative;min-height:min(88vh,780px);display:flex;align-items:center;color:#fff;
+  background:linear-gradient(100deg,rgba(24,16,10,.7) 0%,rgba(24,16,10,.3) 55%,rgba(24,16,10,0) 100%),url(img/bg-feuille.svg?v=3) center/cover #2b1d14}
+.hero .wrap{width:100%;position:relative;z-index:1}
+.peaks{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:70px;display:block}
+.hero h1{font-weight:500;font-size:clamp(2.2rem,5vw,3.8rem);margin-bottom:.4em;max-width:760px}
+.brandline .sep{color:#fff;opacity:.6;margin:0 .3em}
+.brandline{display:block;font-family:"Nothing You Could Do",cursive;font-weight:400;font-size:clamp(1.4rem,2.4vw,1.85rem);letter-spacing:.02em;line-height:1.4;color:#f0b48a;margin-bottom:10px}
+.hero p{font-size:clamp(1.1rem,2vw,1.3rem);font-weight:700;letter-spacing:.02em;max-width:600px;color:#fff;margin-bottom:34px;text-shadow:0 1px 8px rgba(0,0,0,.45)}
+.hero p.tagline{font-family:Lato,sans-serif;font-weight:400;font-style:italic;font-size:clamp(1.1rem,1.9vw,1.3rem);color:#fff;border-left:3px solid var(--orange);padding-left:14px;margin:-14px 0 32px;max-width:620px}
+.hero .actions{display:flex;flex-wrap:wrap;gap:14px}
+.hero .badge{display:inline-block;border:1px solid rgba(255,255,255,.45);padding:6px 14px;border-radius:999px;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:22px}
+
+/* clin d'oeil */
+.facts{background:var(--brun);color:#fff;padding:0}
+.facts .grid{display:grid;grid-template-columns:repeat(4,1fr)}
+.fact{padding:30px 22px;border-right:1px solid rgba(255,255,255,.12)}
+.fact:last-child{border-right:0}
+.fact b{display:block;font-family:"Playfair Display",Georgia,serif;font-weight:700;font-size:1.2rem;color:#f0b48a;margin-bottom:4px;letter-spacing:.03em}
+.fact span{color:#dccbbb;font-size:.95rem}
+.fact a{color:#fff;font-weight:700;text-decoration:none}
+
+/* services */
+.services,.booking{background:var(--creme) var(--grain)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:0 48px;margin-top:40px}
+.card{padding:30px 0;border-top:1px solid #d9c9b6}
+.card svg{width:40px;height:40px;stroke:var(--cuivre);fill:none;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:1.25rem;margin:.7em 0 .4em;color:var(--brun)}
+.card p{color:var(--gris);font-size:1.05rem}
+
+/* realisations */
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:280px;grid-auto-flow:dense;gap:12px;margin-top:44px}
+.gallery figure{position:relative;overflow:hidden;border-radius:3px;cursor:zoom-in;background:#ddd}
+.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.gallery figure:hover img{transform:scale(1.05)}
+.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 10px;font-size:.95rem;color:#fff;font-weight:700;background:linear-gradient(transparent,rgba(0,0,0,.65))}
+.gallery .wide{grid-column:span 2}
+.gtabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.gtabs button{font:inherit;font-size:.95rem;font-weight:700;padding:9px 16px;border-radius:999px;border:1px solid #d9c9b6;background:#fff;color:var(--brun);cursor:pointer;min-height:44px}
+.gtabs button:hover{border-color:var(--cuivre)}
+.gtabs button.on{background:var(--brun);border-color:var(--brun);color:#fff}
+.gallery figure[hidden]{display:none}
+.gallery{margin-top:22px}
+.gallery .tall{grid-row:span 2}
+
+/* videos */
+.videos{background:var(--brun2);color:#fff}
+.videos h2{color:#fff}.videos .lead{color:#d6c4b2}
+.vgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:40px;align-items:start}
+.vgrid .v-wide{grid-column:1/-1}
+.vgrid .v-wide video{aspect-ratio:16/9;object-fit:cover;max-height:560px}
+.vgrid video{width:100%;border-radius:var(--rayon);background:#000}
+.vgrid .v-portrait video{aspect-ratio:9/16;object-fit:cover;max-height:620px}
+.vgrid p{font-size:.9rem;color:#cbb7a4;margin-top:10px}
+
+/* a propos */
+.about .grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;align-items:center}
+.about .photo{position:relative}
+.about img{border-radius:var(--rayon);width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;box-shadow:16px 16px 0 var(--creme2)}
+.stamp{position:absolute;right:-34px;bottom:-30px;width:150px;height:150px;transform:rotate(-12deg);background:var(--creme);border-radius:50%;box-shadow:0 4px 14px rgba(59,42,30,.18)}
+.stamp text{font-family:Cinzel,serif;font-size:10.5px;letter-spacing:2.2px;fill:var(--brun);font-weight:700}
+.about p{margin-bottom:1em;color:var(--texte);font-size:1.15rem}
+.quals{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.quals{gap:0}.quals span{font-family:"Playfair Display",Georgia,serif;font-size:1rem;font-weight:700;color:var(--cuivre);padding:4px 16px;border-left:1px solid #d9c9b6}.quals span:first-child{padding-left:0;border-left:0}
+
+/* reservation */
+
+.sectors{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:44px 0 36px}
+.sector{background:#fffdf9;border:1px solid #e0d2c0;border-radius:var(--rayon);padding:30px}
+.sector h3{font-size:1.15rem;color:var(--brun);margin-bottom:.4em}
+.sector .where{color:var(--cuivre);font-weight:700;margin-bottom:.8em}
+.sector ul{list-style:none}
+.sector li{padding:8px 0;border-top:1px solid var(--creme2);display:flex;justify-content:space-between;gap:12px;font-size:.97rem}
+.sector li span:first-child{color:var(--gris)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin:44px 0 40px;text-align:left}
+.step b{font-family:"Playfair Display",Georgia,serif;color:var(--cuivre);font-size:1.6rem;display:block}
+.step p{color:var(--gris);font-size:.96rem}
+
+/* taille */
+.hedge .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.hedge img{border-radius:var(--rayon);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hedge p{margin-bottom:1.6em;font-size:1.15rem}
+.hedge ul{margin:1em 0 1.6em 1.1em}
+.hedge li{margin-bottom:.4em}
+
+/* contact */
+.contact{background:var(--brun);color:#fff;position:relative}
+.contact h2{color:#fff}
+.contact .grid{display:grid;grid-template-columns:1.2fr 1fr;gap:50px;align-items:center}
+.contact .lead{color:#fff}
+.clist{list-style:none;margin-top:6px}
+.clist li{padding:16px 0;font-size:1.1rem;border-bottom:1px solid rgba(255,255,255,.12);display:flex;gap:18px}
+.clist li span{width:110px;flex:none;font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:1.15rem;color:#f0b48a}
+.clist a{color:#fff;text-decoration:none;font-weight:700}
+.clist a:hover{text-decoration:underline}
+footer{background:var(--brun2);color:#a8927e;font-size:.9rem}
+
+
+
+/* fetes */
+.fetes{background:#24382a;color:#f3e7d3;text-align:center;padding:12px 22px;font-size:.98rem;position:relative}
+.fetes b{font-family:Cinzel,serif;font-weight:700;color:#e7c27d;letter-spacing:.04em}
+.fetes svg{width:22px;height:22px;vertical-align:-5px;margin:0 10px;stroke:#e7c27d;fill:none;stroke-width:1.4;stroke-linecap:round}
+.crest{display:flex;align-items:center;gap:26px;margin-bottom:40px}
+.crest{position:relative;width:max-content;max-width:100%}.crest .tampon{position:absolute;z-index:0;left:-95px;top:-95px;width:250px;height:250px;transform:rotate(-14deg);opacity:.2;pointer-events:none}.crest-txt{z-index:1}
+.crest img{width:150px;height:150px;flex:none;border-radius:50%;box-shadow:0 0 0 6px rgba(240,180,138,.12),0 14px 40px rgba(0,0,0,.45)}
+.crest-txt{position:relative;display:flex;flex-direction:column;align-items:center;padding:22px 42px 18px;border-radius:7px;background:radial-gradient(ellipse at 50% 40%,rgba(255,220,170,.12),rgba(40,18,6,.28) 100%),url(img/bois.jpg) center/cover,#9a6334;border:1px solid #3a1f0d;box-shadow:inset 0 1px 0 rgba(255,225,190,.35),inset 0 -2px 3px rgba(30,12,4,.6),inset 2px 0 3px rgba(30,12,4,.35),inset -2px 0 3px rgba(30,12,4,.35),0 2px 0 #4a2a13,0 5px 0 #3a200e,0 20px 36px rgba(0,0,0,.6)}
+.crest-txt::before,.crest-txt::after{content:"";position:absolute;top:50%;width:9px;height:9px;margin-top:-4px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f2ece4 0,#a79b8d 35%,#5a4f44 75%,#2c241d 100%);box-shadow:0 1px 2px rgba(0,0,0,.6),inset 0 0 0 1px rgba(0,0,0,.25)}
+.crest-txt::before{left:14px}.crest-txt::after{right:14px}
+.neige-cap{position:absolute;left:-6px;right:-6px;top:-13px;width:calc(100% + 12px);height:30px;pointer-events:none;filter:drop-shadow(0 3px 2px rgba(40,20,8,.35));z-index:2}
+.hors-neige .neige-cap{display:none}
+.crest-name{font-family:Cinzel,serif;font-weight:700;text-transform:uppercase;font-size:clamp(2rem,4.3vw,3.4rem);letter-spacing:.07em;line-height:1;white-space:nowrap;color:rgba(42,20,7,.9);text-shadow:0 1px 1px rgba(255,226,190,.4),0 -1px 1px rgba(0,0,0,.55)}
+.crest-sub{display:flex;align-items:center;gap:14px;width:100%;margin-top:10px}
+.crest-sub i{flex:1;height:2px;background:rgba(42,20,7,.8);box-shadow:0 1px 0 rgba(255,226,190,.35)}
+.crest-sub em{font-family:"Nothing You Could Do",cursive;font-style:normal;font-size:clamp(1.3rem,2.2vw,1.7rem);color:rgba(42,20,7,.92);text-shadow:0 1px 0 rgba(255,226,190,.4);white-space:nowrap;font-weight:700}
+.hero p.tagline{margin:0 0 26px}
+.hero h1{font-size:clamp(1.7rem,3.2vw,2.5rem)!important;margin-bottom:.3em}
+.hero p.kw{font-weight:700;font-size:1.12rem;margin-bottom:22px}
+.hero p.invite{font-size:1.15rem;color:#f3e6d8;margin-bottom:18px}
+.hero p.invite{border-left:3px solid var(--orange);padding-left:14px;line-height:1.5}
+.hero p.invite b{font-family:"Playfair Display",Georgia,serif;font-weight:600;font-size:1.35rem;color:#fff}
+@media (max-width:600px){.crest{flex-direction:column;gap:14px;align-items:flex-start}.crest .tampon{width:150px;height:150px;left:-40px;top:-55px}.crest-txt{padding:16px 26px 12px}.crest-name{font-size:1.55rem;letter-spacing:.03em}.crest-sub em{font-size:1.2rem}}
+
+/* rythme du haut de page */
+.crest{margin-bottom:0}
+.hero p.tagline{border:0;padding:0;margin:26px 0 0;max-width:640px;font-size:clamp(1.1rem,1.8vw,1.28rem);color:#ecd3bb;letter-spacing:.01em}
+.hero h1{margin:44px 0 0!important}
+.hero h1::after{content:"";display:block;width:64px;height:2px;background:var(--orange);margin-top:22px}
+.hero p.invite{border:0;padding:0;margin:22px 0 30px;font-size:1.1rem;color:#f1e4d6;line-height:1.55}
+.hero p.invite b{display:block;margin-bottom:4px}
+.hero .actions{align-items:center;gap:18px 22px}
+.hero .actions .gbadge{margin-top:0}
+.hero .assure{margin-top:28px;gap:10px 26px;color:#e6d6c6}
+@media (max-width:600px){.hero p.tagline{margin-top:30px}.hero h1{margin-top:32px!important}.hero .assure{margin-top:22px}}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:48px;align-items:end}
+.voeux{background:rgba(36,56,42,.92);border:1px solid #e7c27d;color:#f3e7d3;padding:22px 24px;border-radius:4px;text-align:center}
+.voeux{position:relative;padding-top:84px!important;overflow:hidden}
+.voeux .boules{position:absolute;left:0;top:0;width:100%;height:92px}
+.voeux .orn{animation:swing 4.5s ease-in-out infinite alternate}
+@keyframes swing{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}
+@media (prefers-reduced-motion:reduce){.voeux .orn{animation:none}}
+.voeux b{display:block;white-space:nowrap;font-family:"Playfair Display",Georgia,serif;font-style:italic;font-size:1.4rem;color:#e7c27d;line-height:1.2}
+.voeux span{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:1.15rem;line-height:1.35}
+.snow{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.snow i{position:absolute;top:-10px;width:6px;height:6px;border-radius:50%;background:#fff;opacity:.75;animation:fall linear infinite}
+@keyframes fall{to{transform:translate3d(30px,95vh,0)}}
+.hors-fetes .fetes,.hors-fetes .voeux,.hors-neige .snow{display:none}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr;gap:28px}}
+.hors-fetes .hero-grid{grid-template-columns:1fr}
+
+
+/* deneigement */
+.neige{background:#e9eef0 var(--grain);padding:56px 0;border-bottom:1px solid #d6dfe3}
+.neige .wrap{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:32px;align-items:center}
+.neige svg{width:64px;height:64px;stroke:#2c4a5a;fill:none;stroke-width:1.3;stroke-linecap:round}
+.neige h2{color:#1f3440;margin:0 0 .25em}.neige h2::after{display:none}
+.neige p{font-size:1.15rem;color:#21160e}
+.neige .btn-cta{white-space:nowrap}
+.hors-hiver .neige,.hors-hiver .card-neige{display:none}
+@media (max-width:900px){.neige .wrap{grid-template-columns:1fr;gap:18px}}
+
+
+/* faq */
+.faq .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;margin-top:36px}
+.faq details{border-top:1px solid #d9c9b6;padding:18px 0}
+.faq summary{cursor:pointer;list-style:none;font-family:"Playfair Display",Georgia,serif;font-weight:600;font-size:1.15rem;color:var(--brun);display:flex;justify-content:space-between;gap:16px;min-height:44px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--cuivre);font-size:1.5rem;line-height:1;flex:none}
+.faq details[open] summary::after{content:"–"}
+.faq details p{margin-top:8px;color:var(--gris);font-size:1.05rem}
+@media (max-width:900px){.faq .grid{grid-template-columns:1fr}}
+
+
+/* services featured */
+.feat{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:40px}
+.fcard{display:block;text-decoration:none;color:inherit;background:#fffdf9;border-radius:4px;overflow:hidden;box-shadow:0 1px 2px rgba(59,42,30,.08),0 10px 30px -12px rgba(59,42,30,.25);transition:transform .35s,box-shadow .35s}
+.fcard:hover{transform:translateY(-4px);box-shadow:0 2px 4px rgba(59,42,30,.08),0 22px 40px -14px rgba(59,42,30,.35)}
+.fcard img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.fcard div{padding:22px 24px 26px}
+.fcard h3{font-size:1.3rem;color:var(--brun);margin-bottom:.3em}
+.fcard p{color:var(--gris);font-size:1.02rem}
+.chips{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:30px}
+.chips span{border:1px solid #d9c9b6;background:#fffdf9;padding:8px 16px;border-radius:999px;font-size:.98rem}
+.chips .lab{border:0;background:none;padding-left:0;font-family:"Playfair Display",Georgia,serif;font-style:italic;color:var(--cuivre);font-size:1.1rem}
+/* how */
+.how{list-style:none;display:flex;justify-content:center;gap:0;margin:40px auto 34px;max-width:760px}
+.how li{flex:1;position:relative;display:flex;flex-direction:column;align-items:center;gap:10px;font-weight:700;font-size:1.05rem}
+.how li+li::before{content:"";position:absolute;top:24px;right:50%;width:100%;height:1px;background:#cdb9a3;z-index:0}
+.how b{position:relative;z-index:1;width:48px;height:48px;border-radius:50%;background:var(--brun);color:#f0b48a;font-family:"Playfair Display",Georgia,serif;font-size:1.3rem;display:grid;place-items:center}
+/* footer */
+footer{padding:54px 0 0}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;padding-bottom:40px}
+.fbrand{display:flex;gap:16px;align-items:center}
+.fbrand b{display:block;font-family:"Nothing You Could Do",cursive;font-weight:400;font-size:1.6rem;line-height:1.4;color:#fff}
+.fbrand span{color:#bba48f}
+footer nav,footer .fgrid>div:last-child{display:flex;flex-direction:column;gap:8px}
+footer .fgrid b{color:#f0b48a;font-weight:700;margin-bottom:4px}
+footer .fgrid a{color:#e3d3c2;text-decoration:none;font-size:1rem}
+footer .fgrid a:hover{color:#fff}
+.fbase{border-top:1px solid rgba(255,255,255,.1);padding:20px 22px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+/* header shrink + reveal */
+header{transition:box-shadow .3s}
+header.scrolled{box-shadow:0 6px 20px rgba(0,0,0,.25)}
+header .nav{transition:height .3s}
+header.scrolled .nav{height:62px}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (max-width:900px){.feat{grid-template-columns:1fr 1fr}.fgrid{grid-template-columns:1fr 1fr}.fbrand{grid-column:1/-1}}
+@media (max-width:560px){.feat{grid-template-columns:1fr}.fgrid{grid-template-columns:1fr}.how li{font-size:.95rem}}
+
+
+/* research additions */
+.assure{list-style:none;display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:20px;font-size:.98rem;color:#f1e6da}
+.assure li{display:flex;align-items:center;gap:8px}
+.assure li::before{content:"";width:16px;height:16px;flex:none;background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f0b48a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12l5 5L20 6'/%3E%3C/svg%3E")}
+.cta-band{background:var(--orange);padding:34px 0;color:#fff}
+.cta-band .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.cta-band p{font-family:"Playfair Display",Georgia,serif;font-size:clamp(1.3rem,2.6vw,1.8rem);font-weight:600}
+.cta-band .btn-cta{background:#fff;color:var(--orange2);box-shadow:none}
+.cta-band .btn-cta:hover{background:var(--creme)}
+.abos{list-style:none;margin:0 0 1.6em;display:grid;gap:8px}
+.abos li{display:flex;gap:10px;align-items:center;font-size:1.05rem}
+.abos li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--cuivre);flex:none}
+@media (max-width:560px){.menu a.tel{display:inline-flex!important;padding:9px;border-radius:50%;font-size:0;gap:0}.menu a.tel svg{width:20px;height:20px}}
+
+
+/* avis */
+.st{display:inline-flex;gap:2px}.st svg{width:16px;height:16px;fill:#f2b33d}
+.gbadge{display:inline-flex;align-items:center;gap:8px;margin-top:22px;color:#fff;text-decoration:none;font-size:.98rem;background:rgba(0,0,0,.35);padding:7px 14px;border-radius:999px}
+.gbadge b{font-weight:700}
+.gbadge+.assure{margin-top:14px}
+.avis{background:#fff}
+.avis-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+.gscore{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--texte);font-size:.98rem}
+.gscore .big{font-family:"Playfair Display",Georgia,serif;font-size:2.8rem;font-weight:600;line-height:1}
+.gscore>span:last-child{display:flex;flex-direction:column;gap:4px}
+.revs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:36px}
+.rev{background:var(--creme);border-radius:4px;padding:28px 26px;display:flex;flex-direction:column;gap:14px}
+.rev blockquote{font-family:"Playfair Display",Georgia,serif;font-size:1.12rem;line-height:1.5;color:var(--brun);flex:1}
+.rev figcaption b{display:block}
+.rev figcaption span{color:var(--gris);font-size:.92rem}
+.avis-links{margin-top:22px}.avis-links a{color:var(--cuivre);font-weight:700}
+@media (max-width:900px){.revs{grid-template-columns:1fr}}
+
+
+/* printemps + terrasses */
+.printemps{background:#eef1e6 var(--grain);padding:56px 0;border-bottom:1px solid #dde3cf}
+.printemps .wrap{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:32px;align-items:center}
+.printemps svg{width:64px;height:64px;stroke:#5b6b2f;fill:none;stroke-width:1.3;stroke-linecap:round}
+.printemps h2{color:#2f3a19;margin:0 0 .25em}.printemps h2::after{display:none}
+.printemps p{font-size:1.15rem}
+.printemps .btn-cta{white-space:nowrap}
+.hors-printemps .printemps{display:none}
+.terr{background:#fff}
+.terr .grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.terr img{width:100%;border-radius:4px;height:auto;box-shadow:16px 16px 0 var(--creme2)}
+.terr .lead{margin-bottom:1.2em}
+@media (max-width:900px){.printemps .wrap{grid-template-columns:1fr;gap:18px}.terr .grid{grid-template-columns:1fr;gap:32px}}
+
+
+.haies{background:#e8efe4 var(--grain);padding:56px 0;border-bottom:1px solid #d3dfcc}
+.haies .wrap{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:32px;align-items:center}
+.haies svg{width:64px;height:64px;stroke:#3f6b3a;fill:none;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.haies h2{color:#23401f;margin:0 0 .25em}.haies h2::after{display:none}
+.haies p{font-size:1.15rem}
+.haies .btn-cta{white-space:nowrap}
+.hors-haies .haies{display:none}
+@media (max-width:900px){.haies .wrap{grid-template-columns:1fr;gap:18px}}
+
+
+.steps3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.steps3 figure{position:relative;margin:0}
+.steps3 img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:4px;box-shadow:none!important}
+.steps3 figcaption{position:absolute;left:8px;bottom:8px;background:rgba(42,29,20,.85);color:#fff;font-size:.85rem;font-weight:700;padding:5px 10px;border-radius:3px}
+@media (max-width:900px){.feat{grid-template-columns:1fr 1fr}}
+
+/* barre mobile */
+.mbar{display:none}
+
+/* lightbox */
+.lb{position:fixed;inset:0;background:rgba(15,10,6,.92);display:none;align-items:center;justify-content:center;z-index:100;padding:20px}
+.lb.open{display:flex}
+.lb img{max-height:90vh;max-width:94vw;border-radius:6px}
+.lb button{position:absolute;top:16px;right:20px;background:none;border:0;color:#fff;font-size:2.4rem;cursor:pointer;line-height:1}
+
+@media (max-width:900px){
+  section{padding:64px 0}
+  .menu a:not(.btn):not(.tel){display:none}
+  .facts .grid{grid-template-columns:1fr 1fr}
+  .fact:nth-child(2){border-right:0}
+  .fact{border-bottom:1px solid rgba(255,255,255,.12)}
+  .cards{grid-template-columns:1fr 1fr}
+  .gallery{grid-template-columns:1fr 1fr;grid-auto-rows:200px}
+  .vgrid,.about .grid,.hedge .grid,.contact .grid,.sectors{grid-template-columns:1fr}
+  .about .grid{gap:36px}
+  .steps{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+  body{font-size:16px;padding-bottom:64px}
+  .brand small{display:block;font-family:Lato,sans-serif;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:#d8c3ad;font-weight:400}
+.brand span{line-height:1.15;font-size:1rem}
+  .menu .btn,.menu a.tel{display:none}
+  .hero{min-height:min(82vh,700px);background-position:center,70% center}
+  .stamp{right:6px;bottom:-24px;width:120px;height:120px}
+  html,body{overflow-x:hidden}
+  .brandline{font-size:1.2rem!important}
+  .hero .actions .btn{width:100%}
+  .cards{grid-template-columns:1fr}
+  .gallery .wide{grid-column:span 2}
+  .mbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;bottom:0;left:0;right:0;z-index:60;box-shadow:0 -4px 16px rgba(0,0,0,.2)}
+  .mbar a{padding:18px 8px;text-align:center;font-weight:700;text-decoration:none;color:#fff;background:var(--brun)}
+  .mbar a.go{background:var(--orange)}
+}
+
+/* ===== Version épurée ===== */
+:root{--orange:#a8582a;--orange2:#8c4520}
+section{padding:120px 0}
+h2{font-weight:500;letter-spacing:-.005em;font-size:clamp(1.8rem,3.4vw,2.6rem)}
+section h2::after{width:40px;height:1px;margin-top:22px}
+.lead{max-width:620px}
+.btn,.btn-cta{border-radius:2px;letter-spacing:.04em}
+.btn-cta{box-shadow:none}
+.btn-cta:hover{transform:none}
+.ticker{background:#6b4f3b;color:#f6ede3;font-size:.9rem;border-bottom:1px solid rgba(255,255,255,.08)}
+.tk-i{color:#f6ede3}
+.tk-i b{background:none;border:1px solid rgba(234,223,210,.35);font-weight:600;letter-spacing:.1em;font-size:.74rem}
+.tk-i::after{background:rgba(234,223,210,.4);width:4px;height:4px}
+.facts{background:var(--creme);color:var(--brun);border-bottom:1px solid #e2d6c7}
+.facts .grid>*{border-color:#e2d6c7!important}
+.facts svg{stroke:var(--cuivre)!important}
+.facts,.facts *{color:var(--brun)!important}
+.facts b,.facts strong{color:var(--brun)!important}
+.cta-band{background:var(--creme2);color:var(--brun);padding:56px 0}
+.cta-band p{font-weight:500}
+.cta-band .btn-cta{background:var(--brun);color:#fff}
+.cta-band .btn-cta:hover{background:var(--brun2)}
+.gallery{gap:18px;grid-auto-rows:300px}
+.gallery figure{border-radius:0;background:#e9e1d6}
+.gallery figure:hover img{transform:scale(1.02)}
+.gallery figcaption{font-weight:400;font-size:.9rem;letter-spacing:.02em;padding:40px 16px 12px;background:linear-gradient(transparent,rgba(20,12,6,.55))}
+.gtabs button{border-radius:0;border:none;border-bottom:1px solid transparent;background:none;padding:10px 4px;margin-right:18px;font-weight:600;color:var(--gris)}
+.gtabs button:hover{border-bottom-color:#cdbba6}
+.gtabs button.on{background:none;color:var(--brun);border-bottom:2px solid var(--brun)}
+.about img{box-shadow:none;border-radius:0}
+.card{border-top:1px solid #e2d6c7}
+
+/* ===== Inspiration Krebs ===== */
+.facts{background:#fff;padding:70px 0 64px}
+.facts .grid>.fact{border:0!important;padding:0 22px}
+.fact b{font-family:"Playfair Display",Georgia,serif;font-size:clamp(2.6rem,5vw,3.6rem);font-weight:600;line-height:1;margin-bottom:12px;letter-spacing:0}
+.fact b{white-space:nowrap}
+@media (max-width:560px){.fact b{font-size:2.2rem}.facts .grid>.fact{padding:0 12px}}
+.fact span{font-size:1.05rem;color:var(--gris)!important;display:block;max-width:220px}
+.svc-lead{font-family:"Playfair Display",Georgia,serif;font-size:clamp(1.3rem,2.4vw,1.75rem);color:var(--gris);max-width:760px;margin-top:6px}
+.svc{margin-top:46px;border-top:1px solid #e2d6c7}
+.svc-row{display:grid;grid-template-columns:1fr 260px 1.1fr;gap:48px;align-items:center;padding:34px 0;border-bottom:1px solid #e2d6c7}
+.svc-row h3{font-size:clamp(1.4rem,2.4vw,1.9rem);font-weight:500;color:var(--brun)}
+.svc-row h3::after{content:"";display:block;width:64px;height:3px;background:var(--cuivre);margin-top:16px}
+.svc-row img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.svc-k{font-weight:700;color:var(--cuivre);font-size:.95rem;margin-bottom:6px}
+.svc-row p{color:var(--gris)}
+.svc-row a{display:inline-block;margin-top:12px;color:var(--brun);font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.svc-row a:hover{color:var(--cuivre)}
+.outline-band{overflow:hidden;background:#fff;padding:46px 0;border-bottom:1px solid #eee5da}
+.ob-track{display:flex;width:max-content;animation:ob 60s linear infinite}
+.ob-track span{white-space:nowrap;font-family:"Playfair Display",Georgia,serif;font-size:clamp(3rem,8vw,6.5rem);font-weight:600;color:transparent;-webkit-text-stroke:1.2px #b9a48d;padding-right:.3em}
+@keyframes ob{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.ob-track{animation:none}}
+.who small{display:block;font-family:Lato,sans-serif;font-size:1.05rem;font-weight:400;color:var(--gris);margin-top:8px;letter-spacing:.02em}
+.about h2.who{color:var(--cuivre)}
+.about .grid{grid-template-columns:1fr;max-width:760px;margin:0 auto}
+.avis{padding:0}
+.avis-split{display:grid;grid-template-columns:1fr 1fr;min-height:640px}
+.why{background:var(--brun);color:#fff;padding:96px 7% 96px max(22px,calc((100vw - var(--max))/2 + 22px))}
+.why .kicker{color:#e0b48d}
+.why h2{color:#fff}.why h2::after{background:#e0b48d}
+.checks{list-style:none;margin-top:30px;display:grid;gap:16px}
+.checks li{position:relative;padding-left:36px;font-size:1.08rem;color:#f1e7dc}
+.checks li::before{content:"";position:absolute;left:0;top:3px;width:20px;height:20px;border-radius:3px;background:#e0b48d url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3.2 3L15 6.8' fill='none' stroke='%232a1d14' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}
+.testi{position:relative;background:linear-gradient(rgba(20,12,6,.35),rgba(20,12,6,.55)),url(img/j-sion-jardin.jpg) center/cover;padding:96px 8%;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;color:#fff}
+.testi h2{color:#fff}.testi h2::after{background:#fff;margin:22px auto 0}
+.slider{position:relative;width:100%;max-width:560px;margin-top:30px;display:grid}
+.slider .rev{grid-area:1/1;background:rgba(255,253,249,.96);text-align:center;align-items:center;opacity:0;visibility:hidden;transition:opacity .6s,visibility .6s;border-radius:2px}
+.slider .rev[data-on]{opacity:1;visibility:visible}
+.slider .rev .st{justify-content:center}
+.slider .rev,.slider .rev b{color:var(--brun)}
+.sl-nav{display:flex;align-items:center;gap:14px;margin-top:20px}
+.sl-nav button{width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.6);background:none;color:#fff;font-size:1.5rem;line-height:1;cursor:pointer}
+.sl-nav button:hover{background:rgba(255,255,255,.15)}
+.sl-dots{display:flex;gap:8px}
+.sl-dots i{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.45)}
+.sl-dots i.on{background:#fff}
+.testi .gscore{margin-top:22px;color:#fff}
+.testi .gscore *{color:#fff!important}
+@media (max-width:900px){
+ .facts .grid{grid-template-columns:1fr 1fr;gap:36px 0}
+ .svc-row{grid-template-columns:1fr;gap:18px}
+ .svc-row img{aspect-ratio:16/9}
+ .avis-split{grid-template-columns:1fr}
+ .why,.testi{padding:72px 22px}
+}
+
+/* ===== Je fais ça ? ===== */
+.ask{background:#fff}
+.ask-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:64px;align-items:center}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.tags button{font:inherit;font-size:.98rem;padding:9px 16px;min-height:44px;border:1px solid #d9c9b6;background:#fff;color:var(--brun);cursor:pointer;border-radius:2px;transition:background .2s,border-color .2s}
+.tags button:hover,.tags button.on{background:var(--creme);border-color:var(--cuivre)}
+.tag-more{align-self:center;font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:1.2rem;color:var(--cuivre);padding:0 6px}
+.ask-card{background:var(--creme);padding:38px 34px;border-top:3px solid var(--cuivre)}
+.ask-card h3{font-size:1.5rem;color:var(--brun);margin-bottom:.3em}
+.ask-card>p{color:var(--gris)}
+.ask-card textarea{width:100%;margin-top:18px;font:inherit;font-size:1rem;padding:14px;border:1px solid #d9c9b6;background:#fff;color:var(--texte);border-radius:2px;resize:vertical}
+.ask-card textarea:focus{outline:2px solid var(--cuivre);outline-offset:1px}
+.ask-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.ask-btns .btn{flex:1 1 0;padding-left:10px;padding-right:10px;justify-content:center;text-align:center}
+.ask-note{margin-top:14px;font-size:.95rem;color:var(--gris)}
+.ask-note a{color:var(--brun);font-weight:700}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (max-width:900px){.ask-grid{grid-template-columns:1fr;gap:40px}.ask-card{padding:30px 22px}}
+.plus{list-style:none;margin:22px 0 26px;display:grid;gap:14px}
+.plus li{position:relative;padding-left:30px;color:var(--gris)}
+.plus li::before{content:"";position:absolute;left:0;top:.55em;width:16px;height:2px;background:var(--cuivre)}
+.plus b{color:var(--brun)}
+
+/* ===== Déneigement mis en avant ===== */
+.hero-neige{display:inline-flex;align-items:center;gap:14px;margin-top:22px;padding:12px 18px;background:rgba(233,242,247,.1);border:1px solid rgba(210,228,238,.45);border-radius:3px;color:#eef5f8;text-decoration:none;transition:background .2s}
+.hero-neige:hover{background:rgba(233,242,247,.2)}
+.hero-neige svg{width:28px;height:28px;stroke:#cfe3ee;fill:none;stroke-width:1.5;stroke-linecap:round;flex:none}
+.hero-neige b{display:block;font-family:"Playfair Display",Georgia,serif;font-size:1.1rem;color:#fff}
+.hero-neige span{font-size:.95rem;line-height:1.3}
+.hero-neige i{font-style:normal;font-size:1.6rem;color:#cfe3ee}
+.hors-hiver .hero-neige{display:none}
+.neige{position:relative;overflow:hidden;background:linear-gradient(160deg,#f4f8fa 0,#dfe9ee 100%);padding:110px 0 100px;border-bottom:1px solid #cfdbe1}
+.neige .wrap{display:block;position:relative;z-index:1;max-width:var(--max)}
+.neige .kicker{color:#3d6478}
+.neige h2{color:#1f3440;font-size:clamp(2.6rem,6vw,4.4rem);margin:0 0 .2em}.neige h2::after{display:block;background:#3d6478}
+.neige-lead{font-size:clamp(1.15rem,2vw,1.4rem);color:#21323b;max-width:620px;margin-top:14px}
+.formules{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:760px;margin-top:34px}
+.formule{background:#fff;border-top:3px solid #3d6478;padding:24px 26px;box-shadow:0 10px 30px -18px rgba(31,52,64,.45)}
+.formule h3{font-size:1.3rem;color:#1f3440;margin-bottom:.35em}
+.formule p{color:#3a4a52;font-size:1.02rem}
+.neige-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.neige .btn-ghost{border:1px solid #1f3440;color:#1f3440;background:transparent}
+.neige .btn-ghost:hover{background:#1f3440;color:#fff}
+.gros-flocon{position:absolute;right:-60px;top:50%;transform:translateY(-50%);width:min(46vw,560px);opacity:.13;pointer-events:none}
+.gros-flocon svg{width:100%;height:auto;stroke:#3d6478;fill:none;stroke-width:.9;stroke-linecap:round;animation:spin 90s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.flocons{position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(3px 3px at 10% 20%,#fff 50%,transparent 51%),radial-gradient(2px 2px at 30% 70%,#fff 50%,transparent 51%),radial-gradient(3px 3px at 55% 35%,#fff 50%,transparent 51%),radial-gradient(2px 2px at 75% 80%,#fff 50%,transparent 51%),radial-gradient(4px 4px at 90% 15%,#fff 50%,transparent 51%),radial-gradient(2px 2px at 45% 90%,#fff 50%,transparent 51%);background-size:420px 420px;animation:fallbg 14s linear infinite;opacity:.9}
+@keyframes fallbg{to{background-position:0 420px}}
+@media (prefers-reduced-motion:reduce){.gros-flocon svg,.flocons{animation:none}}
+@media (max-width:700px){.formules{grid-template-columns:1fr}.neige{padding:80px 0 70px}.gros-flocon{width:80vw;right:-30vw;top:20%}}
+/* ===== Bandeau des fêtes ===== */
+.voeux-band{position:relative;overflow:hidden;text-align:center;color:#f3e7d3;padding:150px 0 80px;background:radial-gradient(ellipse at 50% 60%,#2f5238 0,#1d3324 55%,#142419 100%);border-bottom:3px solid #e7c27d}
+.voeux-band .guirlande{position:absolute;left:0;top:0;width:100%;height:120px}
+.voeux-band .etoiles{position:absolute;inset:0;width:100%;height:100%;opacity:.7}
+.voeux-band .wrap{position:relative}
+.vb-titre{font-family:"Nothing You Could Do",cursive;font-size:clamp(3.4rem,10vw,7.5rem);line-height:1.05;color:#e7c27d;text-shadow:0 2px 0 rgba(0,0,0,.25),0 0 30px rgba(231,194,125,.25)}
+.vb-txt{font-family:"Playfair Display",Georgia,serif;font-size:clamp(1.15rem,2.2vw,1.5rem);margin-top:18px;line-height:1.5}
+.vb-sign{font-family:"Nothing You Could Do",cursive;font-size:clamp(1.6rem,3vw,2.2rem);color:#e7c27d;margin-top:14px}
+.vb-sign::before{content:"– "}
+.voeux-band .orn{animation:swing 4.5s ease-in-out infinite alternate}
+.tw{animation:tw 2.6s ease-in-out infinite alternate}
+@keyframes tw{from{opacity:.15}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.voeux-band .orn,.tw{animation:none}}
+.hors-fetes .voeux-band{display:none}
+@media (max-width:600px){.voeux-band{padding:120px 0 60px}}
+
+
+/* ===== Gazette ===== */
+.gazette{position:relative;margin:30px 0 26px;padding:26px 30px 28px;background:#f3eee3;color:#1c1712;font-family:Georgia,"Times New Roman",serif;box-shadow:0 14px 34px -18px rgba(40,28,18,.5),0 1px 0 rgba(0,0,0,.04);transform:rotate(-.6deg);background-image:radial-gradient(rgba(60,45,30,.06) 1px,transparent 1.2px);background-size:4px 4px}
+.gazette::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,rgba(255,255,255,.35),transparent 40%,rgba(120,90,50,.06))}
+.gz-head{border-bottom:3px double #1c1712;padding-bottom:8px;margin-bottom:12px;text-align:center}
+.gazette .gz-top{background:none;display:flex;justify-content:space-between;font-family:Lato,sans-serif;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:#4a4036;border-bottom:1px solid #1c1712;padding-bottom:6px}
+.gazette .gz-titre{color:#1c1712!important;font-family:"Playfair Display",Georgia,serif;font-weight:900;font-size:clamp(1.6rem,3.4vw,2.4rem);letter-spacing:-.01em;line-height:1.1;margin-top:8px}
+.gazette .gz-rub{color:#f3eee3!important;display:inline-block;font-family:Lato,sans-serif;font-weight:700;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;background:#1c1712;color:#f3eee3;padding:3px 8px}
+.gz-h{font-family:"Playfair Display",Georgia,serif;font-weight:700;font-size:clamp(1.45rem,2.8vw,2rem);line-height:1.15;margin:10px 0 10px;color:#1c1712}
+.gz-chapo{font-weight:700;font-size:1rem;line-height:1.5;margin-bottom:14px;color:#2a221b}
+.gz-cols{columns:2;column-gap:26px;column-rule:1px solid rgba(28,23,18,.25);font-size:.95rem;line-height:1.55;text-align:justify;hyphens:auto}
+.gz-cols p{margin:0 0 .8em;break-inside:avoid}
+.gz-fin::after{content:" ■";color:#6b3a1c;font-size:.8em}
+.gz-lettrine::first-letter{float:left;font-family:"Playfair Display",Georgia,serif;font-weight:900;font-size:3.6em;line-height:.8;padding:6px 8px 0 0}
+.gz-cit{hyphens:none;break-inside:avoid;font-family:"Playfair Display",Georgia,serif;font-style:italic;font-size:1.2rem;line-height:1.35;text-align:left;border-top:2px solid #1c1712;border-bottom:1px solid #1c1712;padding:10px 0;margin:4px 0 14px;color:#6b3a1c}
+.gz-box{break-inside:avoid;background:rgba(28,23,18,.07);border-left:3px solid #6b3a1c;padding:10px 12px;font-size:.9rem;text-align:left}
+.gz-box b{display:block;font-family:Lato,sans-serif;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:#6b3a1c;margin-bottom:3px}
+@media (max-width:600px){.gazette{padding:20px 18px;transform:none}.gz-cols{columns:1}.gz-top span:nth-child(2){display:none}}
+.gz-photo{margin:0 0 16px}
+.gz-photo img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 18%;display:block;filter:contrast(1.03) sepia(.08)}
+.gz-photo figcaption{font-family:Lato,sans-serif;font-size:.78rem;font-style:italic;color:#4a4036;padding-top:6px;border-bottom:1px solid rgba(28,23,18,.3);padding-bottom:6px}
+.gz-box img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block;margin-bottom:10px;filter:contrast(1.03) sepia(.08)}
+.about .gazette{max-width:540px;margin-left:auto;margin-right:auto}
+.about .gazette .gz-titre{font-size:1.7rem}
+.about .gazette .gz-h{font-size:1.4rem}
+.about .gazette .gz-chapo{font-size:.92rem}
+.about .gazette .gz-cols{font-size:.86rem;column-gap:20px}
+.about .gazette .gz-cols p{font-size:inherit;color:#1c1712}
+.about .gazette .gz-cit{font-size:1.02rem}
+.about .gazette .gz-photo img{aspect-ratio:16/10}
+.about .gazette .gz-box{font-size:.8rem}
+.about .gazette .gz-box img{aspect-ratio:4/3}
+
+/* ===== Proposition accueil (hero2) ===== */
+.hero2{position:relative;overflow:hidden;color:#fff;text-align:center;padding:0 0 150px;background:linear-gradient(180deg,#0f1b28 0%,#1d3043 38%,#4a5d70 70%,#8b8a86 100%)}
+.h2-sky{position:absolute;left:0;top:0;width:100%;height:60%;opacity:.8}
+.h2-mont{position:absolute;left:0;bottom:0;width:100%;height:34%}
+.hero2 .snow{z-index:2}
+.h2-in{position:relative;z-index:3;display:flex;flex-direction:column;align-items:center}
+.enseigne{position:relative;padding-top:120px}
+@keyframes balance{from{transform:rotate(-.7deg)}to{transform:rotate(.7deg)}}
+.corde{position:absolute;top:0;width:7px;height:136px;border-radius:3px;background:repeating-linear-gradient(160deg,#c9a472 0 4px,#8a6a43 4px 6px,#d8b886 6px 9px);box-shadow:1px 2px 3px rgba(0,0,0,.4)}
+.corde.c1{left:16%}.corde.c2{right:16%}
+.planches{position:relative;display:flex;flex-direction:column;gap:5px;filter:drop-shadow(0 18px 22px rgba(0,0,0,.55))}
+.planches .neige-cap{position:absolute;left:-10px;right:-10px;top:-24px;width:calc(100% + 20px);height:38px;z-index:3;filter:drop-shadow(0 2px 2px rgba(0,0,0,.25))}
+.planche{position:relative;display:flex;align-items:center;justify-content:center;padding:0 70px;border-radius:4px 6px 5px 3px;background:linear-gradient(180deg,rgba(255,226,180,.18),rgba(0,0,0,0) 30%,rgba(0,0,0,.25)),url(img/bois.jpg);background-size:auto 260%;box-shadow:inset 0 2px 0 rgba(255,228,190,.25),inset 0 -3px 0 rgba(0,0,0,.35),inset 3px 0 6px rgba(0,0,0,.25),inset -3px 0 6px rgba(0,0,0,.25)}
+.planche.p1{height:96px;background-position:0 20%,10% 30%}
+.planche.p2{height:64px;background-position:0 20%,70% 80%;margin:0 26px;transform:rotate(-.4deg)}
+.clou{position:absolute;top:50%;width:11px;height:11px;margin-top:-5px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#e6ded3 0,#8f8579 40%,#3e362f 80%);box-shadow:0 1px 2px rgba(0,0,0,.7)}
+.clou.l{left:20px}.clou.r{right:20px}
+.p1 .clou{top:22%}
+.grave{color:#3a1d0b;opacity:.88;text-shadow:0 1px 0 rgba(255,222,180,.45),0 -1px 0 rgba(0,0,0,.55);mix-blend-mode:multiply}
+.grave.grand{font-family:Cinzel,serif;font-weight:700;text-transform:uppercase;font-size:clamp(1.7rem,4.6vw,3.6rem);letter-spacing:.08em;white-space:nowrap}
+.grave.main{font-family:"Nothing You Could Do",cursive;font-size:clamp(1.3rem,2.6vw,1.9rem);font-weight:700}
+.h2-tag{margin-top:48px;font-style:italic;font-size:clamp(1.05rem,1.8vw,1.25rem);color:#e6edf2;text-shadow:0 1px 6px rgba(0,0,0,.4)}
+.hero2 h1{font-weight:500;font-size:clamp(1.7rem,3.4vw,2.6rem);max-width:820px;margin:16px auto 0;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.35)}
+.hero2 h1::after{content:"";display:block;width:56px;height:2px;background:#e0b48d;margin:20px auto 0}
+.h2-inv{margin:20px 0 28px;font-size:1.1rem;color:#eef2f5}
+.h2-inv b{font-family:"Playfair Display",Georgia,serif;font-weight:600;font-size:1.3rem;color:#fff;display:block;margin-bottom:4px}
+.hero2 .actions{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:16px 22px}
+.hero2 .hero-neige{margin-top:22px}
+.hero2 .assure{justify-content:center;margin-top:24px;color:#e4ebf0}
+@media (prefers-reduced-motion:reduce){.enseigne{animation:none}}
+@media (max-width:600px){.enseigne{padding-top:90px}.corde{height:104px}.planche{padding:0 34px}.planche.p1{height:70px}.planche.p2{height:50px;margin:0 14px}.clou.l{left:10px}.clou.r{right:10px}.hero2{padding-bottom:110px}}
+.enseigne .tampon{position:absolute;z-index:0;left:-120px;top:40px;width:270px;height:270px;transform:rotate(-14deg);opacity:.22;pointer-events:none}
+.enseigne .planches{z-index:1}
+@media (max-width:600px){.enseigne .tampon{width:160px;height:160px;left:-40px;top:40px}}
+/* (rondin retiré) */
+.hero3 .rondin{background:url(img/rondin.png) center/100% 100% no-repeat;box-shadow:none;filter:drop-shadow(0 22px 26px rgba(0,0,0,.6))}
+.hero3 .rondin::before,.hero3 .fentes{display:none}
+.hero3 .rondin-txt{color:#3b1c06;mix-blend-mode:multiply;text-shadow:0 1px 0 rgba(255,235,205,.5),0 -1px 1px rgba(40,15,0,.45)}
+.hero3 .rondin .neige-cap{top:-30px}
+/* inspiration Gladys */
+.pills{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:40px}
+.pills a,.pills span{font:600 .92rem Lato,sans-serif;color:#f4f0ea;padding:9px 18px;border:1px solid rgba(255,255,255,.28);border-radius:999px;background:rgba(10,16,24,.35);backdrop-filter:blur(4px);text-decoration:none}
+.pills a:hover{background:rgba(255,255,255,.12)}
+.hero2 h1,.hero3 h1{font-size:clamp(2rem,4.6vw,3.6rem)!important;line-height:1.08;margin-top:26px!important}
+.hero2 h1 em,.hero3 h1 em{display:block;font-style:italic;color:#e9bf93}
+.hero2 .h2-tag,.hero3 .h2-tag{margin-top:22px}
+.hero3 .rondin .neige-cap{top:-8px;height:58px;left:-12px;width:364px}
+@media (max-width:600px){.hero3 .rondin .neige-cap{top:-6px;height:44px;left:-10px;width:270px}}
+@media (max-width:600px){.pills{gap:8px;margin-top:30px}.pills a,.pills span{font-size:.8rem;padding:7px 12px}}
+/* page d'entrée */
+.hero2,.hero3{min-height:calc(100svh - 100px);display:flex;flex-direction:column;justify-content:center}
+.hero3{padding:40px 0 200px}.hero2{padding-bottom:160px}
+.decouvrir-wrap{display:flex;flex-direction:column;align-items:center;gap:14px;margin-top:34px}
+.decouvrir{display:inline-flex;flex-direction:column;align-items:center;gap:6px;font:700 1.05rem Lato,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#fff;text-decoration:none;padding:16px 38px 12px;border:1px solid rgba(255,255,255,.55);border-radius:999px;background:rgba(10,16,24,.35);backdrop-filter:blur(4px);transition:background .25s,transform .25s}
+.decouvrir:hover{background:#a8582a;border-color:#a8582a;transform:translateY(-2px)}
+.decouvrir span{font-size:1.3rem;letter-spacing:0;animation:hop 1.8s ease-in-out infinite}
+@keyframes hop{50%{transform:translateY(5px)}}
+.intro-rdv{font-size:.92rem;color:#e4ebf0;text-decoration:underline;text-underline-offset:3px}
+.intro-rdv:hover{color:#fff}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){.decouvrir span{animation:none}html{scroll-behavior:auto}}
+@media (max-width:600px){.hero2,.hero3{min-height:calc(100svh - 150px)}}
+/* intro compacte */
+.hero3 .rondin{width:250px;height:250px}
+.hero3 .r-l1{font-size:1.9rem}.hero3 .r-l2{font-size:2.15rem}.hero3 .r-sep{width:100px;margin:10px 0 8px}.hero3 .r-nom{font-size:1.3rem}
+.hero3 .rondin .neige-cap{top:-6px;height:44px;left:-10px;width:270px}
+.hero3 .rondin-wrap .tampon{width:200px;height:200px;left:-110px;top:-40px}
+.hero2 .enseigne{padding-top:90px}.hero2 .corde{height:104px}
+.hero2 .planche.p1{height:76px}.hero2 .planche.p2{height:52px}.hero2 .grave.grand{font-size:clamp(1.6rem,3.6vw,2.8rem)}
+.hero2 .enseigne .tampon{width:210px;height:210px;left:-90px;top:30px}
+.hero2 .pills,.hero3 .pills{margin-top:26px}
+.hero2 h1,.hero3 h1{font-size:clamp(1.8rem,3.6vw,2.9rem)!important;margin-top:18px!important}
+.hero2 h1::after,.hero3 h1::after{margin-top:14px}
+.hero2 .h2-tag,.hero3 .h2-tag{margin-top:14px}
+.decouvrir-wrap{margin-top:24px}
+.hero3{padding:28px 0 150px}.hero2{padding-bottom:90px}
+.h3-foret{height:220px}
+@media (max-width:600px){.hero3 .rondin{width:190px;height:190px}.hero3 .r-l1{font-size:1.45rem}.hero3 .r-l2{font-size:1.65rem}.hero3 .r-nom{font-size:1.05rem}.hero3 .r-sep{width:80px}.hero3 .rondin .neige-cap{width:206px;height:34px;left:-8px;top:-5px}.hero3 .rondin-wrap .tampon{width:140px;height:140px;left:-60px;top:-30px}.pills a,.pills span{font-size:.74rem;padding:6px 10px}.hero2 h1,.hero3 h1{font-size:1.6rem!important}.hero3{padding-bottom:120px}.h3-foret{height:150px}.hero2 .enseigne{padding-top:70px}.hero2 .corde{height:84px}}
+.hero3{padding:20px 0 120px}.h3-foret{height:240px}
+.intro-rdv{text-shadow:0 1px 4px rgba(0,0,0,.8)}.hero3 .rondin-wrap{margin-top:6px}
+@media (max-width:600px){.hero3{padding-bottom:110px}.h3-foret{height:130px}}
+/* fond chaud, comme le reste du site */
+.hero2,.hero3{background:radial-gradient(ellipse at 50% 35%,rgba(168,88,42,.18),transparent 60%),url(img/bg-feuille.svg?v=3) center/cover,linear-gradient(180deg,#2b1d14 0%,#3a281b 60%,#4a3626 100%)}
+.h2-sky,.h3-sky,.h3-lune{display:none}
+.pills a,.pills span,.decouvrir{background:rgba(30,20,12,.4)}
+.hero2 .h2-tag,.hero3 .h2-tag,.intro-rdv{color:#ecdccb}
+/* fond clair et uni */
+.hero2,.hero3{background:#f2eadf;color:#2b1d14}
+.hero2 h1,.hero3 h1{color:#2b1d14;text-shadow:none}
+.hero2 h1 em,.hero3 h1 em{color:#a8582a}
+.hero2 h1::after,.hero3 h1::after{background:#a8582a}
+.hero2 .h2-tag,.hero3 .h2-tag{color:#5c4a3c;text-shadow:none}
+.pills a,.pills span{color:#3b2a1e;border-color:rgba(59,42,30,.22);background:rgba(255,255,255,.6)}
+.pills a:hover{background:#fff}
+.decouvrir{color:#2b1d14;border-color:rgba(43,29,20,.45);background:rgba(255,255,255,.55)}
+.decouvrir:hover{color:#fff}
+.intro-rdv{color:#6b5442;text-shadow:none}.intro-rdv:hover{color:#2b1d14}
+.hero2 .snow i,.hero3 .snow i{background:#fff;box-shadow:0 0 3px rgba(90,70,50,.45)}
+.enseigne .tampon,.rondin-wrap .tampon{filter:brightness(.25) sepia(1);opacity:.1}
+.h2-mont path:last-child{fill:#fbf8f3}
+/* panneau plus léger */
+.hero2 .planche{filter:brightness(1.22) saturate(.8)}
+.hero2 .planche.p1{height:66px}.hero2 .planche.p2{height:46px}
+.hero2 .grave.grand{font-size:clamp(1.4rem,3vw,2.4rem)}.hero2 .grave.main{font-size:clamp(1.1rem,2vw,1.5rem)}
+.hero2 .planches{filter:drop-shadow(0 10px 14px rgba(60,40,20,.25))}
+.hero2 .corde{width:5px}
+.hero3 .rondin{filter:drop-shadow(0 14px 18px rgba(60,40,20,.3))}
+/* fond interactif */
+.h2-fx{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
+/* bandeau avantages */
+.atouts{background:#2b1d14;color:#fff;padding:34px 0}
+.atouts-in{display:grid;grid-template-columns:repeat(4,1fr);gap:22px 30px}
+.atout{display:flex;align-items:center;gap:14px}
+.atout svg{width:40px;height:40px;flex:none;fill:none;stroke:#f1e4d4;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.atout b{display:block;font-family:"Playfair Display",Georgia,serif;font-size:1.12rem;font-weight:600;line-height:1.2;color:#fff}
+.atout span{display:block;font-size:.88rem;line-height:1.4;color:#d8c6b3;margin-top:3px}
+.ex-t{font-weight:700;color:var(--brun);margin-top:18px}
+@media (max-width:900px){.atouts-in{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.atouts-in{grid-template-columns:1fr}.atouts{padding:28px 0}}
+.hero2 .planches .neige-real{left:-10px;width:calc(100% + 20px);top:-34px;height:54px;filter:drop-shadow(0 3px 2px rgba(60,40,20,.28)) drop-shadow(0 -1px 0 rgba(255,255,255,.6))}
+@media (max-width:600px){.hero2 .planches .neige-real{top:-26px;height:42px}}
+.neige-p2{position:absolute;left:-4px;width:calc(100% + 8px);top:-17px;height:26px;z-index:2;filter:drop-shadow(0 2px 2px rgba(60,40,20,.25))}
+.hors-neige .neige-p2{display:none}
+/* lettrage imitation bois */
+.lettrage{position:relative;padding-top:40px;display:flex;flex-direction:column;align-items:center}
+.lettrage .tampon{position:absolute;z-index:0;left:-90px;top:-10px;width:230px;height:230px;transform:rotate(-14deg);filter:brightness(.25) sepia(1);opacity:.1;pointer-events:none}
+.bois-titre{position:relative;z-index:1;margin:0;font-family:Cinzel,serif;font-weight:700;text-transform:uppercase;font-size:clamp(2.6rem,8vw,6.2rem);letter-spacing:.04em;line-height:1}
+.bois-titre span{position:relative;display:inline-block;color:transparent;background:linear-gradient(180deg,rgba(255,230,190,.25),rgba(0,0,0,.15)),url(img/bois.jpg) 30% 40%/auto 180%;-webkit-background-clip:text;background-clip:text;-webkit-text-stroke:1px rgba(70,35,10,.55);filter:drop-shadow(0 1px 0 #6d4422) drop-shadow(0 2px 0 #5a371b) drop-shadow(0 3px 0 #472a14) drop-shadow(0 10px 12px rgba(50,30,10,.35))}
+.bois-nom{position:relative;z-index:1;margin:14px 0 0;font-family:"Nothing You Could Do",cursive;font-weight:700;font-size:clamp(1.4rem,3vw,2.2rem);color:#6b4325}
+.bois-nom::before,.bois-nom::after{content:"";display:inline-block;vertical-align:middle;width:48px;height:2px;background:#b89574;margin:0 16px}
+@media (max-width:600px){.lettrage{padding-top:24px}.bois-titre{font-size:2.3rem;letter-spacing:.02em}.bois-nom::before,.bois-nom::after{width:26px;margin:0 10px}.lettrage .tampon{width:140px;height:140px;left:-30px;top:-10px}}
+/* lettrage mural 3D (inspiration Northwood) */
+.lettrage.mur{padding-top:46px}
+.lettrage.mur .tampon{left:-120px;top:10px;width:260px;height:260px}
+@media (max-width:600px){.lettrage.mur .tampon{width:150px;height:150px;left:-40px;top:10px}}
+.feuille3d{position:relative;z-index:1;width:120px;height:120px;filter:drop-shadow(3px 5px 4px rgba(60,40,20,.35)) drop-shadow(0 1px 0 #3d2410)}
+.mur-titre{position:relative;z-index:1;margin:6px 0 0;font-family:"Playfair Display",Georgia,serif;font-weight:700;font-size:clamp(2.6rem,7.2vw,5.6rem);line-height:1;letter-spacing:-.005em;color:#2e1e13;text-shadow:1px 1px 0 #1d120a,2px 2px 0 #1d120a,3px 4px 6px rgba(60,40,20,.35),8px 12px 18px rgba(60,40,20,.18)}
+.mur-sous{margin:16px 0 0;font-family:Lato,sans-serif;font-weight:700;font-size:clamp(.85rem,1.4vw,1.05rem);letter-spacing:.55em;text-transform:lowercase;color:#3b2a1e;text-shadow:1px 1px 0 rgba(0,0,0,.25),2px 3px 4px rgba(60,40,20,.25);padding-left:.55em}
+@media (max-width:600px){.feuille3d{width:66px;height:66px}.mur-titre{font-size:2.5rem}.mur-sous{letter-spacing:.4em}}
+.logo-bois{position:relative;z-index:1;width:150px;height:150px;filter:drop-shadow(4px 8px 8px rgba(60,40,20,.35))}
+@media (max-width:600px){.logo-bois{width:104px;height:104px}}
+.logo-bois.feuille-n{width:124px;height:auto}
+@media (max-width:600px){.logo-bois.feuille-n{width:86px}}
+/* accroche page d'accueil */
+.hero2 h1.accroche{font-size:clamp(1.9rem,4.4vw,3.4rem)!important;margin-top:26px!important;max-width:900px}
+.hero2 h1.accroche::after{display:none}
+.metiers{margin:16px auto 0;font-size:clamp(1.05rem,1.8vw,1.3rem);line-height:1.5;color:#4a3628;max-width:640px}
+.hero2 .pills{margin-top:22px}
+.intro-cta{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px 22px;margin-top:26px}
+.intro-tel{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:1.1rem;color:#2b1d14;text-decoration:none;padding:12px 18px;border:1px solid rgba(43,29,20,.3);border-radius:3px;background:rgba(255,255,255,.55)}
+.intro-tel svg{width:18px;height:18px;fill:#a8582a}
+.intro-tel:hover{background:#fff}
+.intro-heures{margin-top:12px;font-size:.9rem;color:#6b5442}
+.decouvrir-s{margin-top:22px;padding:10px 26px 8px;font-size:.85rem}
+@media (max-width:600px){.metiers br{display:none}.intro-cta .btn{width:100%;max-width:320px;justify-content:center}}
+.hero2 .lettrage.mur{padding-top:26px}.logo-bois.feuille-n{width:100px}
+.mur-titre{font-size:clamp(2.3rem,5.6vw,4.4rem)}.mur-sous{margin-top:12px}
+.hero2 h1.accroche{margin-top:18px!important;font-size:clamp(1.8rem,3.8vw,3rem)!important}
+.hero2{padding-bottom:60px}
+/* ===== Finition mate ===== */
+.mur-titre{text-shadow:1px 1px 0 #4a3020,2px 2px 0 #4a3020!important;color:#3a2618}
+.mur-sous{text-shadow:none!important;color:#4a3628}
+.logo-bois.feuille-n{filter:saturate(.75) contrast(.88) brightness(.97) drop-shadow(2px 4px 3px rgba(60,40,20,.18))!important}
+.lettrage .tampon{opacity:.08}
+.pills a,.pills span,.decouvrir,.intro-tel{backdrop-filter:none;background:#f7f1e8;box-shadow:none}
+.btn,.btn-cta,.intro-cta .btn{box-shadow:none!important;background-image:none!important}
+.btn-cta{background:#9c5a32}
+.btn-cta:hover{background:#874a27}
+.hero2 h1 em{color:#9c5a32}
+.hero2 .snow i,.h2-fx{filter:none}
+.card,.formule,.ask-card,.gazette,.slider .rev,.gallery figure{box-shadow:none!important}
+.gazette{transform:none}
+.gazette::after{display:none}
+.atouts{background:#3a2a1f}
+*{text-shadow:none}
+.mur-titre{text-shadow:1px 1px 0 #4a3020,2px 2px 0 #4a3020!important}
+/* page d'entrée verrouillée */
+html.verrou,html.verrou body{overflow:hidden;height:100%;overscroll-behavior:none}
+html.verrou .hero2{min-height:var(--hv,100svh)}
+.brand span{font-family:"Playfair Display",Georgia,serif;font-weight:700;font-size:1.35rem;letter-spacing:0;line-height:1.15}
+.brand span small{font-family:Lato,sans-serif;font-weight:400;margin-top:3px}
+.hero2 .lettrage.mur .tampon{left:-48px;top:78px;width:220px;height:220px}
+@media (max-width:600px){.hero2 .lettrage.mur .tampon{width:130px;height:130px;left:-26px;top:100px}}
+.hero2 .mur-sous{font-family:"Nothing You Could Do",cursive;font-weight:700;text-transform:none;letter-spacing:.02em;padding-left:0;font-size:clamp(1.4rem,2.6vw,1.9rem);color:#6b4325;margin-top:10px}
+@media (max-width:600px){.hero2 .mur-sous{font-size:1.3rem;letter-spacing:.02em}}
+/* bannière givrée */
+.ticker{background:linear-gradient(180deg,#e9eff3,#d9e2e8)!important;color:#33434e!important;border-bottom:1px solid #c5d1d9}
+.tk-i{color:#33434e!important}
+.tk-i b{color:#33434e;border:1px solid rgba(51,67,78,.35)!important;background:rgba(255,255,255,.55)!important}
+.tk-i::after{background:#9aabb6!important}
+.hero2 .mur-sous{font-family:"Mrs Saint Delafield",cursive!important;font-weight:400!important;font-size:clamp(1.7rem,2.8vw,2.2rem)!important;color:#5a3a22!important;letter-spacing:0!important;margin-top:10px!important;line-height:1}
+@media (max-width:600px){.hero2 .mur-sous{font-size:1.6rem!important}}
+.hero2 .mur-sous{margin-top:22px!important;letter-spacing:.12em!important}
+@media (max-width:600px){.hero2 .mur-sous{margin-top:16px!important;letter-spacing:.1em!important}}
+html.verrou .hero2{height:var(--hv,100svh);min-height:0!important;padding-top:16px!important;padding-bottom:16px!important;overflow:hidden;justify-content:center}
+@media (max-width:600px){html.verrou .intro-heures{display:none}html.verrou .hero2 .pills span:nth-child(n+3){display:none}html.verrou .intro-cta{margin-top:18px}html.verrou .decouvrir-s{margin-top:14px}}
+/* bannière verte comme les fêtes */
+.ticker{background:linear-gradient(180deg,#2f5238,#1d3324)!important;color:#f3e7d3!important;border-bottom:2px solid #e7c27d!important}
+.tk-i{color:#f3e7d3!important}
+.tk-i b{color:#e7c27d!important;border:1px solid rgba(231,194,125,.6)!important;background:rgba(0,0,0,.15)!important}
+.tk-i::after{background:#e7c27d!important}
+</style>
+<link rel="canonical" href="https://le-coupdemain.ch/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HomeAndConstructionBusiness", "name": "Le Coup Demain", "alternateName": "Le Coup Demain – Mathieu Nicolet", "url": "https://le-coupdemain.ch/", "logo": "https://le-coupdemain.ch/img/logo-ccd.png", "image": "https://le-coupdemain.ch/img/aa-dallage-cloture.jpg", "telephone": "+41797928135", "founder": {"@type": "Person", "name": "Mathieu Nicolet"}, "address": {"@type": "PostalAddress", "addressLocality": "Grugnay", "postalCode": "1955", "addressRegion": "VS", "addressCountry": "CH"}, "areaServed": ["Valais central", "Martigny", "Fully", "Saxon", "Riddes", "Saillon", "Leytron", "Chamoson", "Ardon", "Vétroz", "Conthey", "Sion"], "description": "Jardin, aménagement et réparations en Valais central : taille de haies, création et entretien de terrasses, dallage, clôtures, abattage, rénovation et déneigement. Visite et devis gratuits.", "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "07:30", "closes": "19:00"}]}</script>
+</head>
+<body>
+
+<div class="ticker" role="region" aria-label="Actualités">
+  <div class="tk-track"><div class="tk-set"><a class="tk-i s-hiver" href="#deneigement"><b>Déneigement</b> Abonnements ouverts pour l'hiver : accès, allées et places de parc dégagés avant votre départ</a><a class="tk-i s-hiver" href="#taille"><b>Saison de taille</b> Réservez vos tailles de haie pour le printemps 2027</a><a class="tk-i s-printemps" href="#terrasses"><b>Printemps</b> Remise en état des terrasses et dallages après l'hiver</a><a class="tk-i " href="#reserver"><b>Visite gratuite</b> Devis offert et sans engagement, du lundi au vendredi</a><a class="tk-i s-fetes" href="#avis"><b>Merveilleuses fêtes !</b> Merci pour votre confiance</a></div><div class="tk-set" aria-hidden="true"><a tabindex="-1" class="tk-i s-hiver" href="#deneigement"><b>Déneigement</b> Abonnements ouverts pour l'hiver : accès, allées et places de parc dégagés avant votre départ</a><a tabindex="-1" class="tk-i s-hiver" href="#taille"><b>Saison de taille</b> Réservez vos tailles de haie pour le printemps 2027</a><a tabindex="-1" class="tk-i s-printemps" href="#terrasses"><b>Printemps</b> Remise en état des terrasses et dallages après l'hiver</a><a tabindex="-1" class="tk-i " href="#reserver"><b>Visite gratuite</b> Devis offert et sans engagement, du lundi au vendredi</a><a tabindex="-1" class="tk-i s-fetes" href="#avis"><b>Merveilleuses fêtes !</b> Merci pour votre confiance</a></div></div>
+</div>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><img src="img/logo-ccd.png" alt="Logo Le Coup Demain"><span>Le Coup Demain<small>Mathieu Nicolet</small></span></a>
+    <nav class="menu">
+      <a href="#services">Services</a>
+      <a href="#question">Je fais ça ?</a>
+      <a href="#realisations">Réalisations</a>
+      <a href="#apropos">Qui suis-je</a>
+      <a href="#avis">Avis</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+      <a class="tel" href="tel:+41797928135" aria-label="Appeler le 079 792 81 35"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h3l2 5-2.5 1.5a11 11 0 0 0 7 7L16 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>079 792 81 35</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero2" id="top">
+  
+  
+  <canvas class="h2-fx" aria-hidden="true"></canvas>
+  <div class="wrap h2-in">
+    <div class="lettrage mur">
+      <img class="tampon" src="img/tampon-blanc.png" alt="" width="260" height="260">
+      <img class="logo-bois feuille-n" src="img/feuille-n-bois.png" alt="Feuille d'érable en bois avec le N de Nicolet" width="248" height="303">
+      <p class="mur-titre">Le Coup Demain</p>
+      <p class="mur-sous">Mathieu Nicolet</p>
+    </div>
+    <h1 class="accroche">Mat, c'est le coup de main <em>dans tous vos projets</em></h1>
+    <p class="metiers">Jardin, réparations, aménagement et rénovation <br>à l'intérieur comme à l'extérieur.</p>
+    <div class="pills"><a href="#avis">5,0 ★ · 5 avis Google</a><span>Visite et devis gratuits</span><span>Un seul interlocuteur</span><span>Valais central · de Martigny à Sion</span></div>
+    <div class="intro-cta">
+      <a class="btn btn-cta" href="https://bookings.cloud.microsoft/bookwithme/user/82cf0a9a673b4e0dada2184952978550@le-coupdemain.ch?anonymous&amp;ismsaljsauthenabled&amp;ep=plink">Réserver ma visite gratuite</a>
+      <a class="intro-tel" href="tel:+41797928135"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.4 11.4 0 00.57 3.6 1 1 0 01-.25 1z"/></svg>079 792 81 35</a>
+    </div>
+    <p class="intro-heures">Du lundi au vendredi · basé à Grugnay (Chamoson)</p>
+    <a class="decouvrir decouvrir-s" href="#suite">Découvrir<span aria-hidden="true">↓</span></a>
+  </div></section>
+
+<div id="suite" style="position:relative;top:-70px"></div>
+
+<section class="neige" id="deneigement" aria-label="Déneigement">
+  <div class="flocons" aria-hidden="true"></div>
+  <div class="gros-flocon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M3.3 7l17.4 10M20.7 7L3.3 17M9 4l3 2 3-2M9 20l3-2 3 2M4.5 9.5l.5-3.5 3 1M19.5 14.5l-.5 3.5-3-1M19.5 9.5l-.5-3.5-3 1M4.5 14.5l.5 3.5 3-1"/></svg></div>
+  <div class="wrap">
+    <span class="kicker">C'est la saison</span>
+    <h2>Déneigement</h2>
+    <p class="neige-lead">Accès, allées, escaliers et places de parc dégagés avant votre départ le matin.</p>
+    <div class="formules">
+      <div class="formule"><h3>Abonnement hiver</h3><p>Je passe automatiquement dès 5 cm de neige, sans que vous ayez besoin d'appeler.</p></div>
+      <div class="formule"><h3>À la demande</h3><p>Un appel ou un SMS, et je passe le jour même.</p></div>
+    </div>
+    <div class="neige-btns">
+      <a class="btn btn-cta" href="tel:+41797928135">Appeler le 079 792 81 35</a>
+      <a class="btn btn-ghost" href="sms:+41797928135?&amp;body=Bonjour%20Mathieu%2C%20je%20suis%20int%C3%A9ress%C3%A9%28e%29%20par%20le%20d%C3%A9neigement.">Demander par SMS</a>
+    </div>
+  </div>
+</section>
+<section class="voeux-band" aria-label="Joyeuses fêtes">
+  <svg class="guirlande" viewBox="0 0 1440 120" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><defs>
+<radialGradient id="br" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#ff8a7a"/><stop offset=".55" stop-color="#b3261e"/><stop offset="1" stop-color="#5e0f0b"/></radialGradient>
+<radialGradient id="bo" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#fff0c2"/><stop offset=".5" stop-color="#d9a441"/><stop offset="1" stop-color="#7a5418"/></radialGradient>
+<radialGradient id="bv" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#9fd3a8"/><stop offset=".55" stop-color="#2f6b3e"/><stop offset="1" stop-color="#143320"/></radialGradient></defs><path d="M0 8 Q180 40 360 14 T720 14 T1080 14 T1440 8" fill="none" stroke="#3d6b45" stroke-width="10" stroke-linecap="round"/><path d="M0 8 Q180 40 360 14 T720 14 T1080 14 T1440 8" fill="none" stroke="#6fae73" stroke-width="2.5" stroke-dasharray="2 7" stroke-linecap="round"/><g class="orn" style="animation-delay:0.79s;transform-origin:50px 0"><line x1="50" y1="0" x2="50" y2="74" stroke="#e7c27d" stroke-width="1.2"/><rect x="45.5" y="73" width="9" height="6" rx="1.5" fill="#c9a05a"/><circle cx="50" cy="92" r="13" fill="url(#br)"/><path d="M42.9 86.8 q7.2 -6.5 14.3 0" stroke="#fff" stroke-opacity=".4" stroke-width="1.6" fill="none"/></g><g class="orn" style="animation-delay:1.64s;transform-origin:146px 0"><line x1="146" y1="0" x2="146" y2="30" stroke="#e7c27d" stroke-width="1.2"/><rect x="141.5" y="29" width="9" height="6" rx="1.5" fill="#c9a05a"/><circle cx="146" cy="48" r="13" fill="url(#bo)"/><path d="M138.8 42.8 q7.2 -6.5 14.3 0" stroke="#fff" stroke-opacity=".4" stroke-width="1.6" fill="none"/></g><g class="orn" style="animation-delay:1.17s;transform-origin:242px 0"><line x1="242" y1="0" x2="242" y2="30" stroke="#e7c27d" stroke-width="1.2"/><rect x="237.5" y="29" width="9" height="6" rx="1.5" fill="#c9a05a"/><circle cx="242" cy="51" r="16" fill="url(#bv)"/><path d="M233.2 44.6 q8.8 -8.0 17.6 0" stroke="#fff" stroke-opacity=".4" stroke-width="1.6" fill="none"/></g><g class="orn" style="animation-delay:0.07s;transform-origin:338px 0"><line x1="338" y1="0" x2="338" y2="62" stroke="#e7c27d" stroke-width="1.2"/><rect x="333.5" y="61" width="9" height="6" rx="1.5" fill="#c9a05a"/><circle cx="338" cy="80" r="13" fill="url(#br)"/><path d="M330.9 74.8 q7.2 -6.5 14.3 0" stroke="#fff" stroke-opacity=".4" stroke-width="1.6" fill="none"/></g><g class="orn" style="animation-delay:0.14s;transform-origin:434px 0"><line x1="434" y1="0" x2="434" y2="42" stroke="#e7c27d" stroke-width="1.2"/><rect x="429.5" y="41" width="9" height="6" rx="1.5" fill="#c9a05a"/><circle cx="434" cy="63" r="16" fill="url(#bo)"/><path d="M425.2 56.6 q8.8 -8.0 17.6 0" stroke="#fff" stroke-opacity=".4" stroke-width="1.6" fill="none"/></g><g class="orn" style="animation-delay:0.85s;transform-origin:530px 0"><line x1="530" y1="0" x2="530" y2="30" stroke="#e7c27d" stroke-width="1.2"/><rect x="525.5" y="29" width="9" height="6" rx="1.5" fill="#c9a05a"/><circle cx="530" cy="54" r="19" fill="url(#bv)"/><path d="M519.5 46.4 q10.5 -9.5 20.9 0" stroke="#fff" stroke-opacity=".4" stroke-width="1.6" fill="none"/></g><g class="orn" style="animation-delay:1.89s;transform-origin:626px 0"><line x1="626" y1="0" x2="626" y2="62" stroke="#e7c27d" stroke-width="1.2"/><rect x="621.5" y="61" width="9" height="6" rx="1.5" fill="#c9a05a"/><circle cx="626" cy="80" r="13" fill="url(#br)"/><path d="M618.9 74.8 q7.2 -6.5 14.3 0" stroke="#fff" stroke-opacity=".4" stroke-width="1.6" fill="none"/></g><g class="orn" style="animation-delay:1.15s;transform-origin:722px 0"><line x1="722" y1="0" x2="722" y2="62" stroke="#e7c27d" stroke-width="1.2"/><rect x="717.5" y="61" width="9" height="6" rx="1.5" fill="#c9a05a"/><circle cx="722" cy="80" r="13" fill="url(#bo)"/><path d="M714.9 74.8 q7.2 -6.5 14.3 0" stroke="#fff" stroke-opacity=".4" stroke-width="1.6" fill="none"/></g><g class="orn" style="animation-delay:1.95s;transform-origin:818px 0"><line x1="818" y1="0" x2="818" y2="42" stroke="#e7c27d" stroke-width="1.2"/><rect x="813.5" y="41" width="9" height="6" rx="1.5" fill="#c9a05a"/><circle cx="818" cy="60" r="13" fill="url(#bv)"/><path d="M810.9 54.8 q7.2 -6.5 14.3 0" stroke="#fff" stroke-opacity=".4" stroke-width="1.6" fill="none"/></g><g class="orn" style="animation-delay:1.72s;transform-origin:914px 0"><line x1="914" y1="0" x2="914" y2="30" stroke="#e7c27d" stroke-width="1.2"/><rect x="909.5" y="29" width="9" height="6" rx="1.5" fill="#c9a05a"/><circle cx="914" cy="54" r="19" fill="url(#br)"/><path d="M903.5 46.4 q10.5 -9.5 20.9 0" stroke="#fff" stroke-opacity=".4" stroke-width="1.6" fill="none"/></g><g class="orn" style="animation-delay:0.29s;transform-origin:1010px 0"><line x1="1010" y1="0" x2="1010" y2="74" stroke="#e7c27d" stroke-width="1.2"/><rect x="1005.5" y="73" width="9" height="6" rx="1.5" fill="#c9a05a"/><circle cx="1010" cy="95" r="16" fill="url(#bo)"/><path d="M1001.2 88.6 q8.8 -8.0 17.6 0" stroke="#fff" stroke-opacity=".4" stroke-width="1.6" fill="none"/></g><g class="orn" style="animation-delay:0.62s;transform-origin:1106px 0"><line x1="1106" y1="0" x2="1106" y2="30" stroke="#e7c27d" stroke-width="1.2"/><rect x="1101.5" y="29" width="9" height="6" rx="1.5" fill="#c9a05a"/><circle cx="1106" cy="54" r="19" fill="url(#bv)"/><path d="M1095.5 46.4 q10.5 -9.5 20.9 0" stroke="#fff" stroke-opacity=".4" stroke-width="1.6" fill="none"/></g><g class="orn" style="animation-delay:1.16s;transform-origin:1202px 0"><line x1="1202" y1="0" x2="1202" y2="52" stroke="#e7c27d" stroke-width="1.2"/><rect x="1197.5" y="51" width="9" height="6" rx="1.5" fill="#c9a05a"/><circle cx="1202" cy="70" r="13" fill="url(#br)"/><path d="M1194.8 64.8 q7.2 -6.5 14.3 0" stroke="#fff" stroke-opacity=".4" stroke-width="1.6" fill="none"/></g><g class="orn" style="animation-delay:0.19s;transform-origin:1298px 0"><line x1="1298" y1="0" x2="1298" y2="52" stroke="#e7c27d" stroke-width="1.2"/><rect x="1293.5" y="51" width="9" height="6" rx="1.5" fill="#c9a05a"/><circle cx="1298" cy="73" r="16" fill="url(#bo)"/><path d="M1289.2 66.6 q8.8 -8.0 17.6 0" stroke="#fff" stroke-opacity=".4" stroke-width="1.6" fill="none"/></g><g class="orn" style="animation-delay:0.12s;transform-origin:1394px 0"><line x1="1394" y1="0" x2="1394" y2="30" stroke="#e7c27d" stroke-width="1.2"/><rect x="1389.5" y="29" width="9" height="6" rx="1.5" fill="#c9a05a"/><circle cx="1394" cy="54" r="19" fill="url(#bv)"/><path d="M1383.5 46.4 q10.5 -9.5 20.9 0" stroke="#fff" stroke-opacity=".4" stroke-width="1.6" fill="none"/></g></svg>
+  <svg class="etoiles" viewBox="0 0 1440 320" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="#e7c27d"><path class="tw" style="animation-delay:0.62s" transform="translate(1413 256) scale(1.2)" d="M0 -7l1.8 5.2 5.2 1.8-5.2 1.8L0 7l-1.8-5.2L-7 0l5.2-1.8z"/><path class="tw" style="animation-delay:2.33s" transform="translate(973 269) scale(1.2)" d="M0 -7l1.8 5.2 5.2 1.8-5.2 1.8L0 7l-1.8-5.2L-7 0l5.2-1.8z"/><path class="tw" style="animation-delay:1.08s" transform="translate(528 166) scale(0.8)" d="M0 -7l1.8 5.2 5.2 1.8-5.2 1.8L0 7l-1.8-5.2L-7 0l5.2-1.8z"/><path class="tw" style="animation-delay:0.25s" transform="translate(634 254) scale(1.2)" d="M0 -7l1.8 5.2 5.2 1.8-5.2 1.8L0 7l-1.8-5.2L-7 0l5.2-1.8z"/><path class="tw" style="animation-delay:2.63s" transform="translate(939 193) scale(0.6)" d="M0 -7l1.8 5.2 5.2 1.8-5.2 1.8L0 7l-1.8-5.2L-7 0l5.2-1.8z"/><path class="tw" style="animation-delay:0.35s" transform="translate(876 162) scale(1)" d="M0 -7l1.8 5.2 5.2 1.8-5.2 1.8L0 7l-1.8-5.2L-7 0l5.2-1.8z"/><path class="tw" style="animation-delay:0.46s" transform="translate(1021 227) scale(0.6)" d="M0 -7l1.8 5.2 5.2 1.8-5.2 1.8L0 7l-1.8-5.2L-7 0l5.2-1.8z"/><path class="tw" style="animation-delay:2.89s" transform="translate(178 262) scale(1)" d="M0 -7l1.8 5.2 5.2 1.8-5.2 1.8L0 7l-1.8-5.2L-7 0l5.2-1.8z"/><path class="tw" style="animation-delay:1.02s" transform="translate(737 272) scale(1.2)" d="M0 -7l1.8 5.2 5.2 1.8-5.2 1.8L0 7l-1.8-5.2L-7 0l5.2-1.8z"/><path class="tw" style="animation-delay:1.74s" transform="translate(954 137) scale(0.6)" d="M0 -7l1.8 5.2 5.2 1.8-5.2 1.8L0 7l-1.8-5.2L-7 0l5.2-1.8z"/><path class="tw" style="animation-delay:2.83s" transform="translate(990 298) scale(0.6)" d="M0 -7l1.8 5.2 5.2 1.8-5.2 1.8L0 7l-1.8-5.2L-7 0l5.2-1.8z"/><path class="tw" style="animation-delay:0.18s" transform="translate(654 285) scale(1.2)" d="M0 -7l1.8 5.2 5.2 1.8-5.2 1.8L0 7l-1.8-5.2L-7 0l5.2-1.8z"/><path class="tw" style="animation-delay:0.85s" transform="translate(810 291) scale(1)" d="M0 -7l1.8 5.2 5.2 1.8-5.2 1.8L0 7l-1.8-5.2L-7 0l5.2-1.8z"/><path class="tw" style="animation-delay:0.07s" transform="translate(965 210) scale(0.8)" d="M0 -7l1.8 5.2 5.2 1.8-5.2 1.8L0 7l-1.8-5.2L-7 0l5.2-1.8z"/><path class="tw" style="animation-delay:1.83s" transform="translate(1031 135) scale(0.8)" d="M0 -7l1.8 5.2 5.2 1.8-5.2 1.8L0 7l-1.8-5.2L-7 0l5.2-1.8z"/><path class="tw" style="animation-delay:2.3s" transform="translate(284 183) scale(1.2)" d="M0 -7l1.8 5.2 5.2 1.8-5.2 1.8L0 7l-1.8-5.2L-7 0l5.2-1.8z"/><path class="tw" style="animation-delay:1.17s" transform="translate(1036 140) scale(0.8)" d="M0 -7l1.8 5.2 5.2 1.8-5.2 1.8L0 7l-1.8-5.2L-7 0l5.2-1.8z"/><path class="tw" style="animation-delay:1.35s" transform="translate(1145 191) scale(0.8)" d="M0 -7l1.8 5.2 5.2 1.8-5.2 1.8L0 7l-1.8-5.2L-7 0l5.2-1.8z"/><path class="tw" style="animation-delay:2.46s" transform="translate(1146 191) scale(1.2)" d="M0 -7l1.8 5.2 5.2 1.8-5.2 1.8L0 7l-1.8-5.2L-7 0l5.2-1.8z"/><path class="tw" style="animation-delay:2.96s" transform="translate(1418 217) scale(0.8)" d="M0 -7l1.8 5.2 5.2 1.8-5.2 1.8L0 7l-1.8-5.2L-7 0l5.2-1.8z"/><path class="tw" style="animation-delay:0.45s" transform="translate(380 158) scale(0.8)" d="M0 -7l1.8 5.2 5.2 1.8-5.2 1.8L0 7l-1.8-5.2L-7 0l5.2-1.8z"/><path class="tw" style="animation-delay:1.98s" transform="translate(44 244) scale(0.8)" d="M0 -7l1.8 5.2 5.2 1.8-5.2 1.8L0 7l-1.8-5.2L-7 0l5.2-1.8z"/><path class="tw" style="animation-delay:0.79s" transform="translate(28 157) scale(1.2)" d="M0 -7l1.8 5.2 5.2 1.8-5.2 1.8L0 7l-1.8-5.2L-7 0l5.2-1.8z"/><path class="tw" style="animation-delay:1.6s" transform="translate(1268 264) scale(1)" d="M0 -7l1.8 5.2 5.2 1.8-5.2 1.8L0 7l-1.8-5.2L-7 0l5.2-1.8z"/><path class="tw" style="animation-delay:2.86s" transform="translate(1075 278) scale(0.6)" d="M0 -7l1.8 5.2 5.2 1.8-5.2 1.8L0 7l-1.8-5.2L-7 0l5.2-1.8z"/><path class="tw" style="animation-delay:1.37s" transform="translate(1413 263) scale(1.2)" d="M0 -7l1.8 5.2 5.2 1.8-5.2 1.8L0 7l-1.8-5.2L-7 0l5.2-1.8z"/></g></svg>
+  <div class="wrap">
+    <p class="vb-titre">Joyeuses fêtes</p>
+    <p class="vb-txt">Merci pour votre confiance cette année.<br>Je vous souhaite de belles fêtes et une belle année 2027 !</p>
+    <p class="vb-sign">Mathieu</p>
+  </div>
+</section>
+
+<section class="haies" aria-label="Taille de haies">
+  <div class="wrap">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21v-4M12 21v-4M18 21v-4"/><path d="M3 17h18c0-6-3-11-9-11S3 11 3 17z"/><path d="M8 3l2 2M16 3l-2 2"/></svg>
+    <div>
+      <h2>Taille de haies : inscrivez-vous</h2>
+      <p>Les places partent vite au printemps. Réservez dès maintenant la taille de votre haie, je regroupe les demandes par secteur.</p>
+    </div>
+    <a class="btn btn-cta" href="https://docs.google.com/forms/d/e/1FAIpQLScKtra8VrMNB5Ci-FLunFa_lmUwLGfSg32ojbU-SkrYLOk4xQ/viewform">S'inscrire pour la taille</a>
+  </div>
+</section>
+
+<section class="printemps" aria-label="Printemps">
+  <div class="wrap">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    <div>
+      <h2>Votre terrasse prête pour l'été</h2>
+      <p>Dalles soulevées ou fissurées par le gel, joints abîmés, mousse : je remets votre terrasse en état après l'hiver.</p>
+    </div>
+    <a class="btn btn-cta" href="#terrasses">Voir la rubrique terrasses</a>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <h2>Services</h2>
+    <p class="lead svc-lead">Un seul artisan pour votre jardin, vos extérieurs et vos petits travaux.</p>
+    <div class="svc">
+      <div class="svc-row reveal"><h3>Jardin & abattage</h3><img src="img/abattage-noyer.jpg" alt="Abattage d'un arbre" loading="lazy"><div><p class="svc-k">Garder un jardin sain et dégagé</p><p>Entretien, taille de haies, abattage d'arbres, évacuation des déchets verts.</p><a href="#realisations">Voir les réalisations&nbsp;»</a></div></div>
+      <div class="svc-row reveal"><h3>Terrasses & dallages</h3><img src="img/terrasse-apres.jpg" alt="Terrasse terminée" loading="lazy"><div><p class="svc-k">Créer ou rénover vos extérieurs</p><p>Création de terrasses et de dallages, remise en état après l'hiver.</p><a href="#terrasses">En savoir plus&nbsp;»</a></div></div>
+      <div class="svc-row reveal"><h3>Clôtures & aménagements</h3><img src="img/cloture-terminee.jpg" alt="Clôture posée" loading="lazy"><div><p class="svc-k">Délimiter et protéger</p><p>Pose de clôtures et de palissades, aménagements extérieurs.</p><a href="#realisations">Voir les réalisations&nbsp;»</a></div></div>
+      <div class="svc-row reveal"><h3>Réparations</h3><img src="img/reparation-2.jpg" alt="Mathieu répare un lave-vaisselle" loading="lazy"><div><p class="svc-k">Le coup de main à la maison</p><p>Petits et moyens travaux à l'intérieur, rénovation, mobilier sur mesure.</p><a href="#reserver">Demander une visite&nbsp;»</a></div></div>
+    </div>
+    
+  </div>
+</section>
+<div class="atouts" aria-label="Mes avantages"><div class="wrap atouts-in"><div class="atout"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="10" r="5"/><path d="M6 28c0-6 4.5-10 10-10s10 4 10 10"/></svg><div><b>Un seul interlocuteur</b><span>du devis à la fin du chantier</span></div></div><div class="atout"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 25l6-6M5 27l3-3"/><path d="M14 18l9-9a3 3 0 014 4l-9 9"/><path d="M20 5l7 7"/><path d="M4 9l5-5 4 4-5 5z"/></svg><div><b>Tous les corps de métier</b><span>pas de coordination à gérer</span></div></div><div class="atout"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="11"/><path d="M16 9v7l5 3"/></svg><div><b>Des délais plus courts</b><span>pas de longue liste d'attente</span></div></div><div class="atout"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 26l8-12 5 7 4-5 9 10z"/><circle cx="23" cy="8" r="2.5"/></svg><div><b>Local, en Valais central</b><span>basé à Grugnay (Chamoson)</span></div></div></div></div>
+<section class="ask" id="question">
+  <div class="wrap ask-grid">
+    <div>
+      <span class="kicker">Je fais ça ?</span>
+      <h2>Polyvalent, pour tous vos travaux</h2>
+      <p class="lead">Jardin, extérieurs, réparations, mobilier : un seul numéro pour tout.</p>
+            <p class="ex-t">Quelques exemples de ce que je fais :</p>
+      <div class="tags"><button type="button">Taille de haies</button><button type="button">Entretien de jardin</button><button type="button">Abattage d'arbres</button><button type="button">Évacuation des déchets verts</button><button type="button">Massifs</button><button type="button">Enrochement</button><button type="button">Terrasses</button><button type="button">Dallages</button><button type="button">Allées</button><button type="button">Clôtures</button><button type="button">Palissades</button><button type="button">Réparations à la maison</button><button type="button">Parquet</button><button type="button">Rénovation & peinture</button><button type="button">Aménagement intérieur</button><button type="button">Mobilier sur mesure</button><button type="button">Volières sur mesure</button><button type="button">Entretien de PPE</button><button type="button">Déneigement</button><span class="tag-more">… et bien d'autres choses</span></div>
+    </div>
+    <form class="ask-card reveal" onsubmit="return false">
+      <h3>Vous vous demandez si je fais… ?</h3>
+      <p>Posez-moi la question, je vous réponds.</p>
+      <label for="q-txt" class="sr">Votre question</label>
+      <textarea id="q-txt" rows="4">Bonjour Mathieu, est-ce que vous faites : </textarea>
+      <div class="ask-btns">
+        <a class="btn btn-cta" data-via="wa" href="https://wa.me/41797928135">WhatsApp</a>
+        <a class="btn btn-line" data-via="sms" href="sms:+41797928135">SMS</a>
+        <a class="btn btn-line" data-via="mail" href="mailto:m.nicolet@le-coupdemain.ch">E-mail</a>
+      </div>
+      <p class="ask-note">Ou appelez directement le <a href="tel:+41797928135">079 792 81 35</a>.</p>
+    </form>
+  </div>
+</section>
+
+<div class="outline-band" aria-hidden="true"><div class="ob-track"><span>Jardin · Terrasses · Abattage · Clôtures · Réparations · Déneigement · </span><span>Jardin · Terrasses · Abattage · Clôtures · Réparations · Déneigement · </span></div></div>
+
+
+<section class="terr" id="terrasses">
+  <div class="wrap grid">
+    <div class="steps3">
+      <figure><img src="img/terrasse-1-avant.jpg" alt="Préparation du support en gravier" loading="lazy"><figcaption>1 · Préparation</figcaption></figure>
+      <figure><img src="img/terrasse-2-pendant.jpg" alt="Pose des dalles" loading="lazy"><figcaption>2 · Pose</figcaption></figure>
+      <figure><img src="img/terrasse-3-apres.jpg" alt="Terrasse terminée" loading="lazy"><figcaption>3 · Terminé</figcaption></figure>
+    </div>
+    <div>
+      <h2>Création & entretien de terrasses</h2>
+      <p class="lead">Une nouvelle terrasse ou celle qui a souffert de l'hiver : je m'occupe de tout, du terrassement aux finitions.</p>
+      <ul class="abos">
+        <li>Création de terrasses et de dallages</li>
+        <li>Dalles soulevées ou fissurées remises à niveau ou remplacées</li>
+        <li>Joints refaits, nettoyage et démoussage</li>
+        <li>Bordures, gravier et accès</li>
+      </ul>
+      <a class="btn btn-cta" href="https://bookings.cloud.microsoft/bookwithme/user/82cf0a9a673b4e0dada2184952978550@le-coupdemain.ch?anonymous&amp;ismsaljsauthenabled&amp;ep=plink">Réserver ma visite gratuite</a>
+    </div>
+  </div>
+</section>
+
+<section id="realisations">
+  <div class="wrap">
+    <h2>Réalisations</h2>
+    <div class="gtabs" role="group" aria-label="Filtrer les réalisations"><button type="button" data-f="aa" class="on" aria-pressed="true">Avant / après</button><button type="button" data-f="jar" aria-pressed="false">Jardin & haies</button><button type="button" data-f="ter" aria-pressed="false">Terrasses & dallage</button><button type="button" data-f="aba" aria-pressed="false">Abattage</button><button type="button" data-f="clo" aria-pressed="false">Clôtures & aménagements</button><button type="button" data-f="sur" aria-pressed="false">Sur mesure & rénovation</button><button type="button" data-f="all" aria-pressed="false">Tout voir</button></div>
+    <div class="gallery">
+      <figure data-r data-cat="aa ter" class="wide"><img src="img/aa-dallage-cloture.jpg" alt="Ancien dallage cassé remplacé par une terrasse en dalles" loading="lazy"><figcaption>Nouveau dallage le long de la maison avec remplacement de haie par une palissade</figcaption></figure>
+      <figure data-r data-cat="aa clo jar" class="wide"><img src="img/aa-cloture-haie.jpg" alt="Haie remplacée par une clôture" loading="lazy"><figcaption>Haie remplacée par une clôture</figcaption></figure>
+      <figure data-r data-cat="aa jar" class="wide"><img src="img/aa-haie-taille.jpg" alt="Taille de haie" loading="lazy"><figcaption>Taille de haie</figcaption></figure>
+      <figure data-r data-cat="aa ter" class="wide"><img src="img/aa-dallage-allee.jpg" alt="Allée en dalles" loading="lazy"><figcaption>Allée en dalles</figcaption></figure>
+      <figure data-r data-cat="aa ter" class="wide"><img src="img/avant-apres-terrasse.jpg" alt="Terrasse" loading="lazy"><figcaption>Terrasse</figcaption></figure>
+      <figure data-r data-cat="aa jar" class="wide"><img src="img/aa-haie-rue.jpg" alt="Haie en bord de route" loading="lazy"><figcaption>Haie en bord de route</figcaption></figure>
+      <figure data-r data-cat="aa aba" class="wide"><img src="img/aa-abattage.jpg" alt="Abattage de plusieurs arbres, avant et après" loading="lazy"><figcaption>Abattage de plusieurs arbres</figcaption></figure>
+      <figure data-r data-cat="aa sur" class="wide"><img src="img/aa-parquet.jpg" alt="Parquet avant et après rénovation" loading="lazy"><figcaption>Parquet rénové</figcaption></figure>
+      <figure data-r data-cat="aa sur" class="wide"><img src="img/avant-apres-toiture.jpg" alt="Toiture" loading="lazy"><figcaption>Toiture</figcaption></figure>
+      <figure data-r data-cat="aa clo" class="wide"><img src="img/aa-mur-pierres.jpg" alt="Enrochement" loading="lazy"><figcaption>Enrochement</figcaption></figure>
+      <figure data-r data-cat="aa jar" class="wide"><img src="img/aa-massif.jpg" alt="Massif réaménagé" loading="lazy"><figcaption>Massif réaménagé</figcaption></figure>
+      <figure data-r data-cat="aa jar" class="wide"><img src="img/aa-haie-toit.jpg" alt="Taille d’une haie chez un particulier, avant et après" loading="lazy"><figcaption>Taille de haie chez un particulier</figcaption></figure>
+      <figure data-r data-cat="jar"><img src="img/avant-apres-drone.jpg" alt="Jardin vu du ciel" loading="lazy"><figcaption>Jardin vu du ciel</figcaption></figure>
+      <figure data-r data-cat="jar"><img src="img/j-sion-jardin.jpg" alt="Jardin entretenu, Sion" loading="lazy"><figcaption>Jardin entretenu, Sion</figcaption></figure>
+      <figure data-r data-cat="jar"><img src="img/j-massif.jpg" alt="Massif et galets" loading="lazy"><figcaption>Massif et galets</figcaption></figure>
+      <figure data-r data-cat="jar"><img src="img/j-haie-rue.jpg" alt="Haie taillée" loading="lazy"><figcaption>Haie taillée</figcaption></figure>
+      <figure data-r data-cat="ter"><img src="img/t-dallage-fini.jpg" alt="Dallage terminé le long de la clôture" loading="lazy"><figcaption>Dallage terminé</figcaption></figure>
+      <figure data-r data-cat="ter"><img src="img/t-dallage-pose.jpg" alt="Pose de dalles" loading="lazy"><figcaption>Pose de dalles</figcaption></figure>
+      <figure data-r data-cat="ter"><img src="img/terrasse-apres.jpg" alt="Terrasse terminée" loading="lazy"><figcaption>Terrasse terminée</figcaption></figure>
+      <figure data-r data-cat="aba"><img src="img/abattage-pin.jpg" alt="Abattage d'un arbre" loading="lazy"><figcaption>Abattage d'un arbre</figcaption></figure>
+      <figure data-r data-cat="aba"><img src="img/a-pin-montagnes.jpg" alt="Abattage, Valais central" loading="lazy"><figcaption>Abattage, Valais central</figcaption></figure>
+      <figure data-r data-cat="aba"><img src="img/a-grue.jpg" alt="Abattage avec grue" loading="lazy"><figcaption>Abattage avec grue</figcaption></figure>
+      <figure data-r data-cat="aba"><img src="img/abattage-noyer.jpg" alt="Abattage d'un arbre" loading="lazy"><figcaption>Abattage d'un arbre</figcaption></figure>
+      <figure data-r data-cat="clo"><img src="img/cloture-terminee.jpg" alt="Clôture" loading="lazy"><figcaption>Clôture</figcaption></figure>
+      <figure data-r data-cat="clo"><img src="img/c-palissade.jpg" alt="Palissade décorative" loading="lazy"><figcaption>Palissade décorative</figcaption></figure>
+      <figure data-r data-cat="clo"><img src="img/c-palissade-2.jpg" alt="Palissade" loading="lazy"><figcaption>Palissade</figcaption></figure>
+      <figure data-r data-cat="clo"><img src="img/c-poteaux-bois.jpg" alt="Poteaux de clôture en bois" loading="lazy"><figcaption>Poteaux de clôture en bois</figcaption></figure>
+      <figure data-r data-cat="clo"><img src="img/c-bassin.jpg" alt="Création d'un bassin" loading="lazy"><figcaption>Création d'un bassin</figcaption></figure>
+      <figure data-r data-cat="sur"><img src="img/s-panneau-affichage.jpg?v=5" alt="Panneau d'affichage réalisé sur mesure pour un commerce" loading="lazy"><figcaption>Panneau d'affichage sur mesure</figcaption></figure>
+      <figure data-r data-cat="sur"><img src="img/s-panneau-affichage-2.jpg?v=5" alt="Panneau d'affichage posé sur une terrasse" loading="lazy"><figcaption>Panneau d'affichage posé</figcaption></figure>
+      <figure data-r data-cat="sur"><img src="img/voliere-sur-mesure.jpg" alt="Volière sur mesure" loading="lazy"><figcaption>Volière sur mesure</figcaption></figure>
+      <figure data-r data-cat="sur"><img src="img/s-fabrication.jpg" alt="Fabrication en atelier" loading="lazy"><figcaption>Fabrication en atelier</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap">
+    <p>Un projet similaire chez vous ?</p>
+    <a class="btn btn-cta" href="https://bookings.cloud.microsoft/bookwithme/user/82cf0a9a673b4e0dada2184952978550@le-coupdemain.ch?anonymous&amp;ismsaljsauthenabled&amp;ep=plink">Réserver ma visite gratuite</a>
+  </div>
+</section>
+
+<section class="videos">
+  <div class="wrap">
+    <h2>En images</h2>
+    <div class="vgrid">
+      <div class="v-wide"><video controls muted preload="none" playsinline poster="img/poster-drone.jpg"><source src="video/video-drone.mp4?v=2" type="video/mp4"></video></div>
+      <div class="v-portrait"><video controls muted preload="none" playsinline poster="img/poster-abattage.jpg"><source src="video/video-abattage.mp4?v=2" type="video/mp4"></video></div>
+      <div class="v-portrait"><video controls muted preload="none" playsinline poster="img/poster-gravier.jpg"><source src="video/video-gravier.mp4?v=2" type="video/mp4"></video></div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="apropos">
+  <div class="wrap grid">
+    
+    <div>
+      <h2 class="who">Mathieu Nicolet<small>Paysagiste & bûcheron</small></h2>
+      <p>Paysagiste et bûcheron de métier, je réalise moi-même vos travaux, du premier contact à la fin du chantier.</p>
+      <article class="gazette reveal" aria-label="Portrait de Mathieu Nicolet">
+        <div class="gz-head">
+          <div class="gz-top"><span>Grugnay · Chamoson</span><span>Édition locale</span><span>Octobre 2026</span></div>
+          <p class="gz-titre">La Gazette du Coup Demain</p>
+        </div>
+        <p class="gz-rub">Portrait</p>
+        <h3 class="gz-h">« De cette décision est né Le Coup Demain »</h3>
+        <p class="gz-chapo">À Grugnay (Chamoson), Mathieu Nicolet, bûcheron et paysagiste de formation, a lancé sa propre entreprise. Portrait de celui qu'on appelle quand on a besoin d'un coup de main.</p>
+        <figure class="gz-photo"><img src="img/portrait-mathieu-nb.jpg" alt="Mathieu Nicolet en équipement d'élagage" loading="lazy"><figcaption>Mathieu Nicolet, bûcheron et paysagiste, ici en équipement d'élagage.</figcaption></figure>
+        <div class="gz-cols">
+          <p class="gz-lettrine">Mat, c'est celui qu'on appelle quand on a besoin d'un coup de main. Ultra disponible, passionné par tout ce qui se fait avec les mains, il a beaucoup appris sur le tas, mais surtout aux côtés de son papa. « J'ai toujours eu à cœur d'être celui qu'on appelle quand on a besoin, et de partager mon savoir-faire », confie-t-il.</p>
+          <blockquote class="gz-cit">« La nature, c'est ma passion. J'ai besoin d'évoluer avec elle. »</blockquote>
+          <p>Il se sent bien quand il se rapproche des choses simples de la vie. Longtemps, il n'a pas osé croire que tout ça pouvait être lui. « Parfois, la vie t'amène sur un nouveau chemin, et il suffit d'une décision pour que la destination change. »</p>
+          <p>Aujourd'hui, il se dit heureux et fier d'enfin assumer ses compétences, et de proposer ses services avec le professionnalisme et l'exigence qu'il attend de lui-même.</p>
+          <p class="gz-fin">Son message à ceux qui le suivent : « Merci de faire vivre ce projet, ce logo, ce savoir-faire. Et peut-être à bientôt sur l'un de vos projets ! »</p>
+          <aside class="gz-box"><img src="img/gz-chienne.jpg" alt="La chienne de Mathieu, langue pendante, sur un chemin au coucher du soleil" loading="lazy"><b>Le saviez-vous ?</b> Sur les chantiers, une fidèle boule de poils l'accompagne souvent. Elle le suit partout et saura prendre votre cœur en otage le temps d'un chantier.</aside>
+        </div>
+      </article>
+      <div class="quals"><span>Paysagiste</span><span>Bûcheron</span><span>Basé à Grugnay (Chamoson)</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="avis" id="avis">
+  <div class="avis-split">
+    <div class="why">
+      <span class="kicker">Le Coup Demain est là pour vous aider</span>
+      <h2>Pourquoi faire appel à moi</h2>
+      <ul class="checks">
+        <li>Visite et devis gratuits, sans engagement</li>
+        <li>Un seul interlocuteur : je réalise moi-même vos travaux</li>
+        <li>Paysagiste et bûcheron de métier</li>
+        <li>Basé à Grugnay (Chamoson), j'interviens dans tout le Valais central</li>
+        <li>Polyvalent : un seul numéro, pas besoin de coordonner plusieurs corps de métier</li>
+        <li>Des délais plus courts que dans une grande entreprise</li>
+        <li>Visites du lundi au vendredi, tôt le matin ou en fin de journée</li>
+      </ul>
+    </div>
+    <div class="testi">
+      <h2>Ils m'ont fait confiance</h2>
+      <div class="slider"><figure class="rev" data-on><div class="st"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg></div><blockquote>« Excellent prix. Je recommande sans hésiter ! »</blockquote><figcaption><b>Morganne D.</b><span>Avis Google</span></figcaption></figure><figure class="rev"><div class="st"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg></div><blockquote>« Très professionnel, merci beaucoup ! »</blockquote><figcaption><b>Johann D.</b><span>Avis Google</span></figcaption></figure><figure class="rev"><div class="st"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg></div><blockquote>« Un grand merci pour le travail réalisé ! Notre parquet était abîmé et a été remplacé avec beaucoup de soin et de professionnalisme. Le résultat est impeccable et nous sommes vraiment ravis. »</blockquote><figcaption><b>Morgane C.</b><span>Remplacement de parquet</span></figcaption></figure><figure class="rev"><div class="st"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg></div><blockquote>« Mes remerciements pour la qualité et le professionnalisme du travail accompli. Mon jardin a repris de la force et il déborde à nouveau d'énergie. »</blockquote><figcaption><b>Jasmina C.</b><span>Entretien de jardin</span></figcaption></figure><figure class="rev"><div class="st"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg></div><blockquote>« Travail rapide et efficace, je recommande ! »</blockquote><figcaption><b>Véronique B.</b><span>Avis Google</span></figcaption></figure></div>
+      <div class="sl-nav"><button type="button" class="sl-prev" aria-label="Avis précédent">‹</button><span class="sl-dots"></span><button type="button" class="sl-next" aria-label="Avis suivant">›</button></div>
+      <a class="gscore" href="https://share.google/F7BeePVB24HGYFcxr"><span class="big">5,0</span><span><span class="st"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg></span>5 avis Google</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="booking center" id="reserver">
+  <div class="wrap">
+    <h2>Visite gratuite</h2>
+    <p class="lead">Du lundi au vendredi, 7h30 – 8h30 et 17h30 – 19h. Devis offert, sans engagement.</p>
+    <ol class="how reveal">
+      <li><b>1</b><span>Réservez en ligne</span></li>
+      <li><b>2</b><span>Visite chez vous</span></li>
+      <li><b>3</b><span>Devis par e-mail</span></li>
+    </ol>
+    <p style="margin-top:30px">
+    <a class="btn btn-cta" href="https://bookings.cloud.microsoft/bookwithme/user/82cf0a9a673b4e0dada2184952978550@le-coupdemain.ch?anonymous&amp;ismsaljsauthenabled&amp;ep=plink">Réserver ma visite gratuite</a></p>
+  </div>
+</section>
+
+<section class="hedge" id="taille">
+  <div class="wrap grid">
+    <div>
+      <h2>Saison de taille</h2>
+      <p>Inscrivez votre haie : je regroupe les demandes par secteur et vous confirme une date.</p>
+      <ul class="abos"><li>Taille au printemps et en automne</li><li>Entretien des extérieurs à l'année</li><li>Déneigement en abonnement</li></ul>
+      <a class="btn btn-line" href="https://docs.google.com/forms/d/e/1FAIpQLScKtra8VrMNB5Ci-FLunFa_lmUwLGfSg32ojbU-SkrYLOk4xQ/viewform">S'inscrire pour la taille</a>
+    </div>
+    <img src="img/haie-toit-apres.jpg" alt="Haie taillée chez un particulier" loading="lazy">
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="wrap">
+    <h2>Questions fréquentes</h2>
+    <div class="grid">
+      <details><summary>La visite est-elle vraiment gratuite ?</summary><p>Oui. La visite et le devis sont gratuits et sans engagement. Le devis vous est envoyé par e-mail.</p></details>
+      <details><summary>Dans quelles communes intervenez-vous ?</summary><p>Dans tout le Valais central : Martigny, Fully, Saxon, Charrat, Riddes, Saillon, Leytron, Chamoson, Ardon, Vétroz, Conthey, Sion et environs.</p></details>
+      <details><summary>Comment réserver une visite ?</summary><p>Choisissez un créneau en ligne avec le bouton « Réserver ma visite gratuite ». Mathieu vous rappelle ensuite pour confirmer.</p></details>
+      <details><summary>Qui réalise les travaux ?</summary><p>Mathieu lui-même, du premier contact à la fin du chantier. Vous gardez le même interlocuteur.</p></details>
+      <details><summary>Proposez-vous un entretien régulier ?</summary><p>Oui : taille des haies au printemps et en automne, entretien des extérieurs de PPE et déneigement en abonnement pour l'hiver.</p></details>
+      <details><summary>Je ne trouve pas mon besoin sur le site. Vous le faites ?</summary><p>Peut-être bien ! Je suis polyvalent et je fais beaucoup de choses qui ne figurent pas ici. Posez-moi simplement la question <a href="#question">avec le formulaire</a> ou par téléphone.</p></details>
+      <details><summary>Comment vous contacter rapidement ?</summary><p>Par téléphone au 079 792 81 35 ou par e-mail à m.nicolet@le-coupdemain.ch.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap grid">
+    <div>
+      <h2>Contact</h2>
+      <p style="margin-top:28px"><a class="btn btn-cta" href="tel:+41797928135">Appeler Mathieu</a></p>
+    </div>
+    <ul class="clist">
+      <li><span>Téléphone</span><a href="tel:+41797928135">+41 79 792 81 35</a></li>
+      <li><span>E-mail</span><a href="mailto:m.nicolet@le-coupdemain.ch">m.nicolet@le-coupdemain.ch</a></li>
+      <li><span>Secteur</span><div>Valais central · basé à Grugnay (Chamoson)</div></li>
+      <li><span>Instagram</span><a href="https://www.instagram.com/le_coupdemain/">@le_coupdemain</a></li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap fgrid">
+    <div class="fbrand"><img src="img/logo-ccd.png" alt="" width="64" height="64"><div><b>Le Coup Demain</b><span>Mathieu Nicolet · Grugnay (Chamoson), Valais central</span></div></div>
+    <nav><b>Le site</b><a href="#services">Services</a><a href="#realisations">Réalisations</a><a href="#apropos">Qui suis-je</a><a href="#faq">FAQ</a></nav>
+    <div><b>Contact</b><a href="tel:+41797928135">079 792 81 35</a><a href="mailto:m.nicolet@le-coupdemain.ch">m.nicolet@le-coupdemain.ch</a><a href="https://www.instagram.com/le_coupdemain/">Instagram</a></div>
+  </div>
+  <div class="wrap fbase"><span>© 2026 Le Coup Demain</span><span>Jardin · Aménagement · Réparations</span></div>
+</footer>
+
+<div class="mbar"><a href="tel:+41797928135">Appeler</a><a class="go" href="https://bookings.cloud.microsoft/bookwithme/user/82cf0a9a673b4e0dada2184952978550@le-coupdemain.ch?anonymous&amp;ismsaljsauthenabled&amp;ep=plink">Visite gratuite</a></div>
+
+<div class="lb" id="lb"><button aria-label="Fermer">&times;</button><img alt=""></div>
+<script>
+const lb=document.getElementById('lb'),lbi=lb.querySelector('img');
+document.querySelectorAll('.gallery figure').forEach(f=>f.addEventListener('click',()=>{const i=f.querySelector('img');lbi.src=i.src;lbi.alt=i.alt;lb.classList.add('open')}));
+lb.addEventListener('click',e=>{if(e.target!==lbi)lb.classList.remove('open')});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('open')});
+</script>
+<script>
+{
+  const d=new Date(), m=d.getMonth()+1, j=d.getDate();
+  const fetes=(m===12&&j>=1)||(m===1&&j<=10);
+  if(!fetes) document.body.classList.add('hors-fetes');
+  if(!(m>=11||m<=1)) document.body.classList.add('hors-hiver');
+  if(m!==2) document.body.classList.add('hors-haies');
+  if(!(m>=3&&m<=6)) document.body.classList.add('hors-printemps');
+  const neige=(m===12)||(m===1&&j<=15);
+  if(!neige) document.body.classList.add('hors-neige');
+  else if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+    document.querySelectorAll('.snow').forEach(box=>box.innerHTML=Array.from({length:40},()=>{const s=2+Math.random()*5;return `<i style="left:${Math.random()*100}%;width:${s}px;height:${s}px;animation-duration:${8+Math.random()*10}s;animation-delay:${-Math.random()*18}s;opacity:${.35+Math.random()*.5}"></i>`}).join(''));
+  }
+}
+
+{
+  const hd=document.querySelector('header');
+  const onS=()=>hd.classList.toggle('scrolled',scrollY>30);onS();addEventListener('scroll',onS,{passive:true});
+  const els=document.querySelectorAll('.reveal,.gallery figure,.card,.faq details,.about .photo');
+  els.forEach(e=>e.classList.add('reveal'));
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{rootMargin:'0px 0px -8% 0px'});
+    els.forEach((e,i)=>{e.style.transitionDelay=(i%4)*70+'ms';io.observe(e)});
+  } else els.forEach(e=>e.classList.add('in'));
+}
+
+(function(){const bs=document.querySelectorAll('.gtabs button'),fs=document.querySelectorAll('.gallery figure');
+function f(k){fs.forEach(x=>{x.hidden=!(k==='all'||x.dataset.cat.split(' ').includes(k))});bs.forEach(b=>{const on=b.dataset.f===k;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)})}
+bs.forEach(b=>b.addEventListener('click',()=>f(b.dataset.f)));f('aa')})();
+
+(function(){if(!matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+const it=[...document.querySelectorAll('.tk-set:not([aria-hidden]) .tk-i')];const b=document.body.classList;const v=it.filter(e=>!(b.contains('hors-hiver')&&e.classList.contains('s-hiver'))&&!(b.contains('hors-printemps')&&e.classList.contains('s-printemps'))&&!(b.contains('hors-fetes')&&e.classList.contains('s-fetes')));let i=0;function show(){if(!v.length)return;it.forEach(e=>e.classList.remove('on'));v[i%v.length].classList.add('on');i++}show();setInterval(show,5000)})();
+</script>
+
+<script>
+(function(){var sl=document.querySelector('.slider');if(!sl)return;var it=[].slice.call(sl.children),d=document.querySelector('.sl-dots'),k=0,t;
+it.forEach(function(_,i){var e=document.createElement('i');if(!i)e.className='on';d.appendChild(e)});
+function go(n){it[k].removeAttribute('data-on');d.children[k].className='';k=(n+it.length)%it.length;it[k].setAttribute('data-on','');d.children[k].className='on'}
+function auto(){clearInterval(t);if(!matchMedia('(prefers-reduced-motion:reduce)').matches)t=setInterval(function(){go(k+1)},7000)}
+document.querySelector('.sl-prev').onclick=function(){go(k-1);auto()};document.querySelector('.sl-next').onclick=function(){go(k+1);auto()};auto();})();
+</script>
+
+<script>
+(function(){var ta=document.getElementById('q-txt');if(!ta)return;var base='Bonjour Mathieu, est-ce que vous faites : ';
+document.querySelectorAll('.tags button').forEach(function(b){b.addEventListener('click',function(){var on=b.classList.toggle('on');var sel=[].map.call(document.querySelectorAll('.tags button.on'),function(x){return x.textContent.toLowerCase()});ta.value=base+(sel.length?sel.join(', ')+' ?':'');})});
+document.querySelectorAll('.ask-btns a').forEach(function(a){a.addEventListener('click',function(){var t=encodeURIComponent(ta.value.trim()),v=a.dataset.via;
+if(v=='wa')a.href='https://wa.me/41797928135?text='+t;else if(v=='sms')a.href='sms:+41797928135?&body='+t;else a.href='mailto:m.nicolet@le-coupdemain.ch?subject='+encodeURIComponent('Question depuis le site')+'&body='+t;})});})();
+</script>
+
+
+<script>
+(function(){
+const hero=document.querySelector('.hero2'),cv=hero&&hero.querySelector('.h2-fx');if(!cv)return;
+const ctx=cv.getContext('2d'),reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const neige=!document.body.classList.contains('hors-neige');
+let W,H,dpr,P=[],mx=-999,my=-999,run=true,raf;
+const leafCols=['#c47a3e','#a8582a','#8a9a5b','#d39a52'];
+function size(){dpr=Math.min(2,devicePixelRatio||1);W=hero.clientWidth;H=hero.clientHeight;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0)}
+function make(init){const n=neige?{r:1.5+Math.random()*3.5,vy:.35+Math.random()*.8}:{r:5+Math.random()*5,vy:.4+Math.random()*.6};
+ return Object.assign(n,{x:Math.random()*W,y:init?Math.random()*H:-12,vx:0,ph:Math.random()*6.28,rot:Math.random()*6.28,vr:(Math.random()-.5)*.03,c:leafCols[Math.random()*4|0],a:.55+Math.random()*.4})}
+function init(){size();const n=Math.round(W*H/(neige?9000:26000));P=Array.from({length:n},()=>make(true))}
+function leaf(p){ctx.save();ctx.translate(p.x,p.y);ctx.rotate(p.rot);ctx.globalAlpha=p.a*.8;ctx.fillStyle=p.c;ctx.beginPath();ctx.moveTo(0,-p.r);ctx.quadraticCurveTo(p.r*.9,0,0,p.r);ctx.quadraticCurveTo(-p.r*.9,0,0,-p.r);ctx.fill();ctx.strokeStyle='rgba(60,35,15,.35)';ctx.lineWidth=.8;ctx.beginPath();ctx.moveTo(0,-p.r);ctx.lineTo(0,p.r);ctx.stroke();ctx.restore()}
+function step(){ctx.clearRect(0,0,W,H);
+ for(const p of P){p.ph+=.012;const dx=p.x-mx,dy=p.y-my,d2=dx*dx+dy*dy,R=120;
+  if(d2<R*R){const d=Math.sqrt(d2)||1,f=(1-d/R)*2.2;p.vx+=dx/d*f;p.y+=dy/d*f*.6}
+  p.vx*=.92;p.x+=p.vx+Math.sin(p.ph)*(neige?.35:.8);p.y+=p.vy;p.rot+=p.vr+p.vx*.01;
+  if(p.y>H+12||p.x<-30||p.x>W+30)Object.assign(p,make(false));
+  if(neige){ctx.globalAlpha=p.a;ctx.fillStyle='#fff';ctx.shadowColor='rgba(120,100,80,.35)';ctx.shadowBlur=1.5;ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,6.283);ctx.fill();ctx.shadowBlur=0}else leaf(p)}
+ ctx.globalAlpha=1;if(run&&!reduce)raf=requestAnimationFrame(step)}
+init();step();
+addEventListener('resize',()=>{init();if(reduce)step()});
+function move(x,y){const r=hero.getBoundingClientRect();mx=x-r.left;my=y-r.top;}
+hero.addEventListener('pointermove',e=>move(e.clientX,e.clientY));
+hero.addEventListener('pointerleave',()=>{mx=my=-999});
+hero.addEventListener('touchmove',e=>{const t=e.touches[0];if(t)move(t.clientX,t.clientY)},{passive:true});
+if('IntersectionObserver' in window)new IntersectionObserver(es=>{run=es[0].isIntersecting;cancelAnimationFrame(raf);if(run&&!reduce)raf=requestAnimationFrame(step)}).observe(hero);
+})();
+</script>
+
+<script>
+(function(){
+const h=document.documentElement,hero=document.querySelector('.hero2');if(!hero)return;
+function fit(){
+ const mb=document.querySelector('.mbar'),mbh=(mb&&getComputedStyle(mb).display!=='none')?mb.offsetHeight:0;
+ const top=hero.getBoundingClientRect().top+scrollY,avail=innerHeight-top-mbh;
+ hero.style.setProperty('--hv',avail+'px');
+ const inn=hero.querySelector('.h2-in');if(!inn)return;inn.style.zoom='';
+ const cs=getComputedStyle(hero),pad=parseFloat(cs.paddingTop)+parseFloat(cs.paddingBottom);
+ const need=inn.scrollHeight,room=avail-pad-10;
+ if(h.classList.contains('verrou')&&need>room)inn.style.zoom=Math.max(.55,room/need).toFixed(3);
+}
+fit();addEventListener('resize',fit);addEventListener('load',fit);document.fonts&&document.fonts.ready.then(fit);
+function ouvrir(cible){if(!h.classList.contains('verrou'))return false;h.classList.remove('verrou');const z=hero.querySelector('.h2-in');if(z)z.style.zoom='';
+ const el=document.querySelector(cible);if(el)requestAnimationFrame(()=>el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}));return true}
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const c=a.getAttribute('href');if(c.length>1&&c!=='#top'&&h.classList.contains('verrou')){e.preventDefault();ouvrir(c);history.replaceState(null,'',c)}}));
+})();
+</script>
+</body>
+</html>
